@@ -84,4 +84,31 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 * Asociar tracks a álbum
 * Guardar información
 
+***
+
+# Distribución por sprints
+* Sprint 1: HU01, HU02
+* Sprint 2: HU03, HU04, HU05
+* Sprint 3: HU06, HU07, HU08
+
+***
+
+# Estrategia de trabajo
+El equipo trabajará bajo un enfoque iterativo, donde cada sprint entregará funcionalidades funcionales del producto.
+* Las tareas serán asignadas equitativamente según complejidad.
+* Se hará seguimiento semanal en reuniones.
+* Se usará el tablero de GitHub para control de avances.
+* Cada integrante reportará bloqueos oportunamente.
+
 # Diseño UX/UI
+Se desarrollará un prototipo de media fidelidad que incluirá:
+* Pantalla de catálogo de álbumes.
+* Pantalla de detalle de álbum.
+* Listado de artistas.
+* Detalle de artista.
+* Listado de coleccionistas.
+* Detalle de coleccionista.
+* Formulario de creación de álbum.
+* Formulario de asociación de tracks.
+
+El diseño será navegable y representará el flujo completo de las 8 historias de usuario.
