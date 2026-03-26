@@ -19,3 +19,17 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 ***
 
 # Diseño UX/UI
+
+
+***
+
+# Reglas y horario del equipo
+## Horario
+Lunes y jueves desde las 20:30 hasta las 22:00
+
+## Reglas
+* Puntualidad
+* Responsabilidad
+* Comunicación activa
+* Cumplimiento de entregas
+* Respeto y colaboración
