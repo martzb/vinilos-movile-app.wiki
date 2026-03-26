@@ -11,3 +11,6 @@ HU06 | Ver detalle de coleccionista | Ver gustos de coleccionista | Media | 3 | 
 HU07 | Crear un álbum | Agregar álbum al sistema | Alta | 5 | Sprint 3 | - Formulario<br>- Validaciones<br>- Enviar datos
 HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Sprint 3 | - Formulario tracks<br>- Relación con álbum
 
+***
+
+# Diseño UX/UI
