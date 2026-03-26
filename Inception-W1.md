@@ -1,5 +1,10 @@
 # Product Backlog
 
+El backlog de producto fue construido con base en las 8 historias de usuario proporcionadas.
+Se priorizaron primero las funcionalidades de consulta (catálogo y detalles), ya que permiten entregar valor temprano al usuario.
+Posteriormente se incluyeron funcionalidades de exploración (artistas y coleccionistas) y finalmente las funcionalidades de creación y edición (crear álbum y asociar tracks).
+La distribución en sprints se realizó considerando la complejidad y el valor incremental del producto.
+
 ID | Historia de Usuario | Descripción | Prioridad | Puntos | Sprint | Tareas
 -- | -- | -- | -- | -- | -- | --
 HU01 | Consultar catálogo de álbumes | Ver lista de álbumes disponibles | Alta | 3 | Sprint 1 | - Crear vista lista<br>- Consumir API<br>- Mostrar álbumes
