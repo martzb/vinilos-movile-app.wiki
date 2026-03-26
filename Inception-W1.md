@@ -1,3 +1,28 @@
+# Equipo de trabajo
+
+Nombre completo | Correo electrónico
+-- | --
+Rubén Eduardo Camargo Ortegón | r.camargoo@uniandes.edu.co
+Diego Alejandro Rojas Diaz | da.rojasd1@uniandes.edu.co
+David Rojas Jimenez | d.rojasj2@uniandes.edu.co
+Brian Enrique Martinez Guevara | be.martinezg1@uniandes.edu.co
+
+***
+
+# Acuerdos y reglas del equipo
+1. Puntualidad: Nos conectaremos 5 minutos antes de cada reunión.
+1. Responsabilidad: Cada integrante cumplirá con sus tareas asignadas en el tiempo establecido.
+1. Comunicación: Usaremos un canal oficial (WhatsApp/Discord) para informar avances o bloqueos.
+1. Respeto: Escucharemos y valoraremos las ideas de todos los miembros.
+1. Compromiso: Revisaremos el trabajo antes de entregarlo para asegurar calidad.
+
+# Horarios de trabajo
+Reunión obligatoria: Lunes: 20:30 – 22:00.
+Reunión adicional (opcional): Jueves: 20:30 – 22:00.
+Medio: Virtual (Google Meet / Teams)
+
+***
+
 # Product Backlog
 
 El backlog de producto fue construido con base en las 8 historias de usuario proporcionadas.
@@ -19,17 +44,3 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 ***
 
 # Diseño UX/UI
-
-
-***
-
-# Reglas y horario del equipo
-## Horario
-Lunes y jueves desde las 20:30 hasta las 22:00
-
-## Reglas
-* Puntualidad
-* Responsabilidad
-* Comunicación activa
-* Cumplimiento de entregas
-* Respeto y colaboración
