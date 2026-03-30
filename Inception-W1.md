@@ -167,9 +167,9 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 
 **Agenda:**
 1. Acuerdos y reglas del equipo
-2. Distribución por sprint
-3. Priorización y distribución de historias
-4. Configuración inicial del repositorio
+2. Priorización de historias
+3. Distribución por sprint
+4. Diseño UX/UI
 
 **Evidencia:** [Link video reunión]
 
