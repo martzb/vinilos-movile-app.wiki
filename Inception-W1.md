@@ -166,12 +166,10 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 - **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
 
 **Agenda:**
-1. Presentación del equipo
-2. Lectura y análisis del enunciado del proyecto
-3. Selección de las 8 historias de usuario del MVP
-4. Construcción del backlog y estimación de puntos
-5. Distribución de tareas por sprint e integrante
-7. Configuración inicial del repositorio
+1. Selección de las 8 historias de usuario del MVP
+2. Construcción del backlog y estimación de puntos
+3. Distribución de tareas por sprint e integrante
+4. Configuración inicial del repositorio
 
 **Evidencia:** [Link video reunión]
 
