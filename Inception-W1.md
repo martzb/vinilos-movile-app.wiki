@@ -98,66 +98,66 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 ### HU01 – Consultar catálogo de álbumes
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 1 | Crear fragment de lista de álbumes | Rubén | Sprint 1 |
-| 2 | Consumir endpoint GET /albums | Diego | Sprint 1 |
-| 3 | Mostrar portada, nombre y artista en cada card | Rubén | Sprint 1 |
-| 4 | Pruebas E2E vista catálogo | David | Sprint 1 |
+| 1 | Crear fragmento de lista de álbumes | Ruben | Sprint 1 |
+| 2 | Consumir endpoint GET /albums | Ruben | Sprint 1 |
+| 3 | Mostrar portada, nombre y artista en cada tarjeta | Diego | Sprint 1 |
+| 4 | Ejecutar pruebas E2E de la vista de catálogo | Diego | Sprint 1 |
 
 ### HU02 – Ver detalle de un álbum
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 5 | Crear fragment de detalle de álbum | Diego | Sprint 1 |
-| 6 | Implementar navegación desde listado a detalle | Brian | Sprint 1 |
-| 7 | Mostrar tracks, artista, año y descripción | Diego | Sprint 1 |
-| 8 | Pruebas E2E vista detalle álbum | David | Sprint 1 |
+| 5 | Crear fragmento de detalle de álbum | David | Sprint 1 |
+| 6 | Implementar navegación desde el listado al detalle | David | Sprint 1 |
+| 7 | Mostrar tracks, artista, año y descripción del álbum | Brian | Sprint 1 |
+| 8 | Ejecutar pruebas E2E de la vista de detalle de álbum | Brian | Sprint 1 |
 
 ### HU03 – Consultar listado de artistas
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 9 | Crear fragment de lista de artistas | Rubén | Sprint 2 |
-| 10 | Consumir endpoint GET /musicians | Diego | Sprint 2 |
-| 11 | Mostrar foto y nombre en cada card de artista | Rubén | Sprint 2 |
-| 12 | Pruebas E2E vista artistas | David | Sprint 2 |
+| 9 | Crear fragmento de lista de artistas | Ruben | Sprint 2 |
+| 10 | Consumir endpoint GET /musicians | Ruebn | Sprint 2 |
+| 11 | Mostrar foto y nombre en cada tarjeta de artista | Diego | Sprint 2 |
+| 12 | Ejecutar pruebas E2E de la vista de artistas | Diego | Sprint 2 |
 
 ### HU04 – Ver detalle de artista
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 13 | Crear fragment de detalle de artista | Brian | Sprint 2 |
-| 14 | Implementar navegación desde listado a detalle | Brian | Sprint 2 |
-| 15 | Mostrar información completa del artista | Diego | Sprint 2 |
-| 16 | Pruebas E2E vista detalle artista | David | Sprint 2 |
+| 13 | Crear fragmento de detalle de artista | David | Sprint 2 |
+| 14 | Implementar navegación desde el listado al detalle | David | Sprint 2 |
+| 15 | Mostrar información completa del artista | Brian | Sprint 2 |
+| 16 | Ejecutar pruebas E2E de la vista de detalle de artista | Brian | Sprint 2 |
 
 ### HU05 – Consultar coleccionistas
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 17 | Crear fragment de lista de coleccionistas | Rubén | Sprint 2 |
-| 18 | Consumir endpoint GET /collectors | Diego | Sprint 2 |
-| 19 | Mostrar nombre y email por coleccionista | Brian | Sprint 2 |
-| 20 | Pruebas E2E vista coleccionistas | David | Sprint 2 |
+| 17 | Crear fragmento de lista de coleccionistas | Ruben | Sprint 2 |
+| 18 | Consumir endpoint GET /collectors | Ruben | Sprint 2 |
+| 19 | Mostrar nombre y correo electrónico de cada coleccionista | Diego | Sprint 2 |
+| 20 | Ejecutar pruebas E2E de la vista de coleccionistas | Diego | Sprint 2 |
 
 ### HU06 – Ver detalle de coleccionista
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 21 | Crear fragment de detalle de coleccionista | Brian | Sprint 3 |
-| 22 | Mostrar álbumes y artistas favoritos | Brian | Sprint 3 |
-| 23 | Mostrar gustos musicales del coleccionista | Rubén | Sprint 3 |
-| 24 | Pruebas E2E vista detalle coleccionista | David | Sprint 3 |
+| 21 | Crear fragmento de detalle de coleccionista | Brian | Sprint 3 |
+| 22 | Mostrar álbumes y artistas favoritos del coleccionista | Brian | Sprint 3 |
+| 23 | Mostrar gustos musicales del coleccionista | Ruben | Sprint 3 |
+| 24 | Ejecutar pruebas E2E de la vista de detalle de coleccionista | Ruben | Sprint 3 |
 
 ### HU07 – Crear un álbum
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 25 | Crear formulario de nuevo álbum | Rubén | Sprint 3 |
-| 26 | Validar campos requeridos del formulario | Rubén | Sprint 3 |
-| 27 | Consumir endpoint POST /albums | Diego | Sprint 3 |
-| 28 | Pruebas E2E creación de álbum | David | Sprint 3 |
+| 25 | Crear formulario de registro de álbum | Diego | Sprint 3 |
+| 26 | Validar campos obligatorios del formulario | Diego | Sprint 3 |
+| 27 | Consumir endpoint POST /albums | David | Sprint 3 |
+| 28 | Ejecutar pruebas E2E de la creación de álbum | David | Sprint 3 |
 
 ### HU08 – Asociar tracks a álbum
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
-| 29 | Crear formulario de tracks | Brian | Sprint 3 |
-| 30 | Asociar track a álbum existente | Brian | Sprint 3 |
-| 31 | Consumir endpoint POST /albums/{id}/tracks | Diego | Sprint 3 |
-| 32 | Pruebas E2E asociación de tracks | David | Sprint 3 |
+| 29 | Crear formulario de registro de tracks | Brian | Sprint 3 |
+| 30 | Asociar track a un álbum existente | Brian | Sprint 3 |
+| 31 | Consumir endpoint POST /albums/{id}/tracks | David | Sprint 3 |
+| 32 | Ejecutar pruebas E2E de la asociación de tracks | David | Sprint 3 |
 
 ### Resumen de distribución por integrante
 
