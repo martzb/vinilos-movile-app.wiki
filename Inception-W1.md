@@ -46,72 +46,131 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 **Total puntos: 26**
 
 
-# Tareas por historia de usuario
-## HU01 – Consultar catálogo de álbumes
-* Crear vista lista de álbumes
-* Consumir API de álbumes
-* Mostrar información básica (nombre, artista, imagen)
+### Distribución por sprint
 
-## HU02 – Ver detalle de álbum
-* Crear vista de detalle
-* Implementar navegación desde listado
-* Mostrar información completa
+| Sprint | Historias de usuario | Puntos |
+|---|---|---|
+| Sprint 1 | HU01, HU02 | 6 pts |
+| Sprint 2 | HU03, HU04, HU05 | 7 pts |
+| Sprint 3 | HU06, HU07, HU08 | 13 pts |
+| **Total** | **8 HU** | **26 pts** |
 
-## HU03 – Consultar artistas
-* Crear vista listado de artistas
-* Consumir API
-* Mostrar lista
+---
 
-## HU04 – Ver detalle de artista
-* Crear vista detalle
-* Mostrar información del artista
-* Navegación desde listado
+## Tareas por historia de usuario
 
-## HU05 – Consultar coleccionistas
-* Crear vista listado
-* Consumir API
-* Mostrar información básica
+### HU01 – Consultar catálogo de álbumes
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 1 | Crear fragment de lista de álbumes | Rubén | Sprint 1 |
+| 2 | Consumir endpoint GET /albums | Diego | Sprint 1 |
+| 3 | Mostrar portada, nombre y artista en cada card | Rubén | Sprint 1 |
+| 4 | Pruebas E2E vista catálogo | David | Sprint 1 |
 
-## HU06 – Ver detalle de coleccionista
-* Crear vista detalle
-* Mostrar gustos musicales
-* Relacionar con álbumes
+### HU02 – Ver detalle de un álbum
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 5 | Crear fragment de detalle de álbum | Diego | Sprint 1 |
+| 6 | Implementar navegación desde listado a detalle | Brian | Sprint 1 |
+| 7 | Mostrar tracks, artista, año y descripción | Diego | Sprint 1 |
+| 8 | Pruebas E2E vista detalle álbum | David | Sprint 1 |
 
-## HU07 – Crear álbum
-* Crear formulario
-* Validar datos
-* Enviar información al backend
+### HU03 – Consultar listado de artistas
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 9 | Crear fragment de lista de artistas | Rubén | Sprint 2 |
+| 10 | Consumir endpoint GET /musicians | Diego | Sprint 2 |
+| 11 | Mostrar foto y nombre en cada card de artista | Rubén | Sprint 2 |
+| 12 | Pruebas E2E vista artistas | David | Sprint 2 |
 
-## HU08 – Asociar tracks a álbum
-* Crear formulario de tracks
-* Asociar tracks a álbum
-* Guardar información
+### HU04 – Ver detalle de artista
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 13 | Crear fragment de detalle de artista | Brian | Sprint 2 |
+| 14 | Implementar navegación desde listado a detalle | Brian | Sprint 2 |
+| 15 | Mostrar información completa del artista | Diego | Sprint 2 |
+| 16 | Pruebas E2E vista detalle artista | David | Sprint 2 |
 
-***
+### HU05 – Consultar coleccionistas
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 17 | Crear fragment de lista de coleccionistas | Rubén | Sprint 2 |
+| 18 | Consumir endpoint GET /collectors | Diego | Sprint 2 |
+| 19 | Mostrar nombre y email por coleccionista | Brian | Sprint 2 |
+| 20 | Pruebas E2E vista coleccionistas | David | Sprint 2 |
 
-# Distribución por sprints
-* Sprint 1: HU01, HU02
-* Sprint 2: HU03, HU04, HU05
-* Sprint 3: HU06, HU07, HU08
+### HU06 – Ver detalle de coleccionista
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 21 | Crear fragment de detalle de coleccionista | Brian | Sprint 3 |
+| 22 | Mostrar álbumes y artistas favoritos | Brian | Sprint 3 |
+| 23 | Mostrar gustos musicales del coleccionista | Rubén | Sprint 3 |
+| 24 | Pruebas E2E vista detalle coleccionista | David | Sprint 3 |
 
-***
+### HU07 – Crear un álbum
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 25 | Crear formulario de nuevo álbum | Rubén | Sprint 3 |
+| 26 | Validar campos requeridos del formulario | Rubén | Sprint 3 |
+| 27 | Consumir endpoint POST /albums | Diego | Sprint 3 |
+| 28 | Pruebas E2E creación de álbum | David | Sprint 3 |
 
-# Estrategia de trabajo
-El equipo trabajará bajo un enfoque iterativo, donde cada sprint entregará funcionalidades funcionales del producto.
-* Las tareas serán asignadas equitativamente según complejidad.
-* Se hará seguimiento semanal en reuniones.
-* Se usará el tablero de GitHub para control de avances.
-* Cada integrante reportará bloqueos oportunamente.
+### HU08 – Asociar tracks a álbum
+| # | Tarea | Responsable | Sprint |
+|---|---|---|---|
+| 29 | Crear formulario de tracks | Brian | Sprint 3 |
+| 30 | Asociar track a álbum existente | Brian | Sprint 3 |
+| 31 | Consumir endpoint POST /albums/{id}/tracks | Diego | Sprint 3 |
+| 32 | Pruebas E2E asociación de tracks | David | Sprint 3 |
 
-# Diseño UX/UI
-Se desarrollará un prototipo de media fidelidad que incluirá:
-* Pantalla de catálogo de álbumes.
-* Pantalla de detalle de álbum.
-* Listado de artistas.
-* Detalle de artista.
-* Listado de coleccionistas.
-* Detalle de coleccionista.
-* Formulario de creación de álbum.
-* Formulario de asociación de tracks.
+### Resumen de distribución por integrante
 
-El diseño será navegable y representará el flujo completo de las 8 historias de usuario.
+| Integrante | Issues asignados | Total |
+|---|---|---|
+| Rubén | #1, #3, #9, #11, #17, #23, #25, #26 | 8 issues |
+| Diego | #2, #5, #7, #10, #15, #18, #27, #31 | 8 issues |
+| David | #4, #8, #12, #16, #20, #24, #28, #32 | 8 issues |
+| Brian | #6, #13, #14, #19, #21, #22, #29, #30 | 8 issues |
+
+---
+
+## Diseño UX/UI
+
+**Enlace al prototipo:** https://www.figma.com/design/s3AyeclII7qIoXP5pKDV4Z/Aplicaciones-m%C3%B3viles?node-id=0-1&t=tVlr0jV8lAwdwtGw-1
+
+### Pantallas implementadas
+
+| # | Pantalla | Historia de usuario |
+|---|---|---|
+| 1 | Inicio / Bottom Navigation | Navegación global |
+| 2 | Catálogo de álbumes | HU01 |
+| 3 | Detalle de álbum | HU02 |
+| 4 | Listado de artistas | HU03 |
+| 5 | Detalle de artista | HU04 |
+| 6 | Listado de coleccionistas | HU05 |
+| 7 | Detalle de coleccionista | HU06 |
+| 8 | Crear álbum | HU07 |
+| 9 | Agregar tracks | HU08 |
+
+---
+
+## Evidencia de reuniones
+
+### Reunión semana 1 — Inception
+
+- **Fecha:** 29 de Marzo 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Presentación del equipo
+2. Lectura y análisis del enunciado del proyecto
+3. Selección de las 8 historias de usuario del MVP
+4. Construcción del backlog y estimación de puntos
+5. Distribución de tareas por sprint e integrante
+7. Configuración inicial del repositorio
+
+**Evidencia:** [Link video reunión]
+
+---
