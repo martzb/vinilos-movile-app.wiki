@@ -1,4 +1,4 @@
-# 👥 Integrantes del equipo
+# Integrantes del equipo
 
 | Nombre Completo                     | Correo Electrónico                |
 |-----------------------------------|----------------------------------|
@@ -9,7 +9,7 @@
 
 ---
 
-# 🤝 Acuerdos y compromisos del equipo
+# Acuerdos y compromisos del equipo
 
 1. **Puntualidad**  
    Nos comprometemos a conectarnos o llegar a las reuniones al menos 5 minutos antes de la hora acordada.
@@ -28,30 +28,30 @@
 
 ---
 
-# ⚙️ Metodología o mecánica de trabajo
+# Metodología o mecánica de trabajo
 
-## 📅 Frecuencia de reuniones
+## Frecuencia de reuniones
 - 2 veces por semana
 
-## 📌 Días de reunión
+##  Días de reunión
 - Lunes y jueves
 
-## ⏰ Hora
+## Hora
 - 20:30 – 22:00
 
-## 💻 Lugar o medio
+## Lugar o medio
 - Google Meet o Microsoft Teams
 
 ---
 
-## 🧩 Organización de tareas
+## Organización de tareas
 
 - Se asignarán tareas específicas a cada integrante en cada reunión.
 - Se llevará un registro de actividades mediante un tablero Kanban.
 
 ---
 
-## 📊 Seguimiento y cumplimiento
+## Seguimiento y cumplimiento
 
 - Se revisarán avances en cada reunión.
 - Si algún integrante tiene dificultades, se comunicará con anticipación.
