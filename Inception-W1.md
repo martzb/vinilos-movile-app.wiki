@@ -138,8 +138,6 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 
 <img width="559" height="777" alt="image" src="https://github.com/user-attachments/assets/1c9bfa1b-3902-470d-a742-f35473157287" />
 
-https://www.figma.com/proto/s3AyeclII7qIoXP5pKDV4Z/Aplicaciones-m%C3%B3viles?node-id=0-1&t=tVlr0jV8lAwdwtGw-1
-
 **Enlace al prototipo:** https://www.figma.com/design/s3AyeclII7qIoXP5pKDV4Z/Aplicaciones-m%C3%B3viles?node-id=0-1&t=tVlr0jV8lAwdwtGw-1
 
 ### Pantallas implementadas
