@@ -15,7 +15,7 @@
    Nos comprometemos a conectarnos o llegar a las reuniones al menos 5 minutos antes de la hora acordada.
 
 2. **Comunicación activa**  
-   Mantendremos comunicación constante a través del medio definido (WhatsApp, correo, etc.) para informar avances o dificultades.
+   Mantendremos comunicación constante a través del medio definido (Slack, correo, etc.) para informar avances o dificultades.
 
 3. **Responsabilidad**  
    Cada integrante cumplirá con las tareas asignadas dentro de los tiempos establecidos.
