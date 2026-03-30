@@ -43,6 +43,9 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 
 ***
 
+**Total puntos: 26**
+
+
 # Tareas por historia de usuario
 ## HU01 – Consultar catálogo de álbumes
 * Crear vista lista de álbumes
