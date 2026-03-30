@@ -14,7 +14,7 @@
 1. **Puntualidad**  
    Nos comprometemos a conectarnos o llegar a las reuniones al menos 5 minutos antes de la hora acordada.
 
-2. **Comunicación activa**  
+2. **Comunicación efectiva**  
    Mantendremos comunicación constante a través del medio definido (Slack, correo, etc.) para informar avances o dificultades.
 
 3. **Responsabilidad**  
