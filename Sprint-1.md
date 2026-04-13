@@ -21,9 +21,9 @@
 ## Arquitectura
 
 ### Diagrama de clases
-
-<img width="3150" height="3330" alt="Diagrama de clases V2" src="https://github.com/user-attachments/assets/d289e703-d596-44d7-8047-fecc6d0ae832" />
-
+<p align="center">
+  <img width="3150" height="3330" alt="Diagrama de clases V2" src="https://github.com/user-attachments/assets/d289e703-d596-44d7-8047-fecc6d0ae832" />
+</p>
 ### Diagrama de componentes
 
 
