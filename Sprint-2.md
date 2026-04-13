@@ -6,7 +6,7 @@
 | # | Tarea | Responsable | Sprint |
 |---|---|---|---|
 | 9 | Crear fragmento de lista de artistas | Ruben | Sprint 2 |
-| 10 | Consumir endpoint GET /musicians | Ruebn | Sprint 2 |
+| 10 | Consumir endpoint GET /musicians | Ruben | Sprint 2 |
 | 11 | Mostrar foto y nombre en cada tarjeta de artista | Diego | Sprint 2 |
 | 12 | Ejecutar pruebas E2E de la vista de artistas | Diego | Sprint 2 |
 
