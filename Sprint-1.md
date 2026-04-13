@@ -17,3 +17,13 @@
 | 6 | Implementar navegación desde el listado al detalle | David | Sprint 1 |
 | 7 | Mostrar tracks, artista, año y descripción del álbum | Brian | Sprint 1 |
 | 8 | Ejecutar pruebas E2E de la vista de detalle de álbum | Brian | Sprint 1 |
+
+## Arquitectura
+
+### Diagrama de clases
+
+<img width="3150" height="3330" alt="Diagrama de clases V2" src="https://github.com/user-attachments/assets/d289e703-d596-44d7-8047-fecc6d0ae832" />
+
+### Diagrama de componentes
+
+
