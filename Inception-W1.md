@@ -208,7 +208,7 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 4. Diseño UX/UI
 
 **Evidencia:** 
-https://drive.google.com/drive/folders/1xI86m_iPxYrJ18ufXUMmv1gCXB5LH1Vb
+https://drive.google.com/file/d/1eJ28miGzigbX2FlIdjf6nqvN4u5ki-WH/view?usp=sharing
 
 ---
 
