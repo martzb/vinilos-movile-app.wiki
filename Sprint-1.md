@@ -24,6 +24,22 @@
 
   ![Diagrama de clases](https://github.com/user-attachments/assets/aa0de316-c1bf-4f83-b640-ac60798a5c67)
 
+#### Decisiones de diseño
+
+##### Separación de responsabilidades:
+
+* Los Modelos contienen únicamente atributos y relaciones del dominio (álbumes, artistas, coleccionistas, tracks).
+
+* Los ViewModels concentran la lógica de negocio y exponen métodos para consultar, filtrar, crear o actualizar datos.
+
+* Las Views se limitan a mostrar la información y a invocar métodos del ViewModel.
+
+#### Consistencia con MVVM:
+
+* Se garantiza que la vista nunca interactúe directamente con los modelos.
+
+* Los ViewModels actúan como puente, manteniendo la aplicación escalable y mantenible.
+
 ### Diagrama de componentes
 
 
