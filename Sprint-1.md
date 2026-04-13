@@ -21,9 +21,9 @@
 ## Arquitectura
 
 ### Diagrama de clases
-<p align="center">
+
   ![Diagrama de clases](https://github.com/user-attachments/assets/aa0de316-c1bf-4f83-b640-ac60798a5c67)
-</p>
+
 ### Diagrama de componentes
 
 
