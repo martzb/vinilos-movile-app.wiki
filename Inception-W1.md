@@ -210,3 +210,17 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 **Evidencia:** [Link video reunión]
 
 ---
+
+## Comentarios de mejora
+
+### Rubrica 1
+
+Rubrica: El diseño de UX/UI incluye las ventanas, componentes gráficos y transiciones que soportan las 8 historias de usuario a implementar. 
+
+Comentario: Las transiciones no estan completas, algunos flujos no se logran validar.
+
+### Rubrica 2
+
+Rubrica: El prototipo de UX/UI es de calidad wireframe y navegable. 
+
+Comentario: Por favor verifiquen que se pueda acceder a cada una de las pantallas.
