@@ -226,4 +226,4 @@ Rubrica: El prototipo de UX/UI es de calidad wireframe y navegable.
 Comentario: Por favor verifiquen que se pueda acceder a cada una de las pantallas.
 
 ##Solución de comentario
-<img width="1512" height="982" alt="image" src="https://github.com/user-attachments/assets/521e9691-c07b-4219-b19b-6390cec3da8f" />
+<img width="1010" height="575" alt="image" src="https://github.com/user-attachments/assets/521e9691-c07b-4219-b19b-6390cec3da8f" />
