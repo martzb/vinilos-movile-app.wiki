@@ -192,7 +192,7 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 
 ---
 
-## Evidencia de reuniones
+## Evidencia de reuniones W1
 
 ### Reunión semana 1 — Inception
 
@@ -228,7 +228,9 @@ Comentario: Por favor verifiquen que se pueda acceder a cada una de las pantalla
 
 ## Solución de comentario
 <img width="1010" height="575" alt="image" src="https://github.com/user-attachments/assets/521e9691-c07b-4219-b19b-6390cec3da8f" />
-## Evidencia de reuniones
+
+---
+## Evidencia de reuniones W2
 
 ### Reunión semana 2 (Lunes) — Inception
 
