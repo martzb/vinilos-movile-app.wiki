@@ -207,7 +207,8 @@ HU08 | Asociar tracks a álbum | Agregar canciones a un álbum | Alta | 5 | Spri
 3. Distribución por sprint
 4. Diseño UX/UI
 
-**Evidencia:** [Link video reunión]
+**Evidencia:** 
+https://drive.google.com/drive/folders/1xI86m_iPxYrJ18ufXUMmv1gCXB5LH1Vb
 
 ---
 
@@ -227,3 +228,32 @@ Comentario: Por favor verifiquen que se pueda acceder a cada una de las pantalla
 
 ## Solución de comentario
 <img width="1010" height="575" alt="image" src="https://github.com/user-attachments/assets/521e9691-c07b-4219-b19b-6390cec3da8f" />
+## Evidencia de reuniones
+
+### Reunión semana 2 (Lunes) — Inception
+
+- **Fecha:** 06 de Abril 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Revisión comentarios del tutor
+2. Definición de tareas de mejora Diseño UX/UI
+
+**Evidencia:** 
+https://drive.google.com/file/d/1NUhk8eTjHNXNGS4DZWKIQRIdPYOOr4wj/view?usp=sharing
+
+### Reunión semana 2 (Domingo) — Inception
+
+- **Fecha:** 12 de Abril 2026
+- **Horario:** 20:30 – 21:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Revisión de las mejoras en el Diseño UX/UI
+2. Revisión y validación de la concordancia entre las HU definidas y el flujo del Diseño UX/UI
+
+**Evidencia:** 
+https://drive.google.com/file/d/1_kUy6ZZNEvJAo5w8D7DXZIHNo33Exv5j/view?usp=sharing
