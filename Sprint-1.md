@@ -22,7 +22,7 @@
 
 ### Diagrama de clases
 
-  ![Diagrama de clases](https://github.com/user-attachments/assets/aa0de316-c1bf-4f83-b640-ac60798a5c67)
+![Copia de Diagrama de clases V2](https://github.com/user-attachments/assets/1f6b88c8-b6c6-4ca7-9bfc-cf5eabbf26ac)
 
 #### Decisiones de diseño
 
