@@ -41,5 +41,7 @@
 * Los ViewModels actúan como puente, manteniendo la aplicación escalable y mantenible.
 
 ### Diagrama de componentes
+<img width="4280" height="2000" alt="Diagrama Componentes Vinilos (1)" src="https://github.com/user-attachments/assets/aed94251-6d4c-4a92-a49f-370eaa7cb4fc" />
+
 
 
