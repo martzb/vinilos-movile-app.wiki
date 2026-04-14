@@ -41,7 +41,7 @@
 * Los ViewModels actúan como puente, manteniendo la aplicación escalable y mantenible.
 
 ### Diagrama de componentes
-<img width="4000" height="650" alt="Diagrama Componentes Vinilos (1)" src="https://github.com/user-attachments/assets/aed94251-6d4c-4a92-a49f-370eaa7cb4fc" />
+<img width="4000" height="650" alt="Diagrama Componentes Vinilos (2)" src="https://github.com/user-attachments/assets/d196b6fa-7c2d-41c7-b0f3-f0a15cd7991b"/>
 
 #### Decisiones de diseño
 * Cada entidad del dominio (Album, Artista, Coleccionista, Track) cuenta con un repositorio dedicado que actúa como único punto de acceso a los datos para el ViewModel. El repositorio encapsula la lógica de decisión entre dos fuentes: la API REST a través de VinilosApiService (datos en línea) y la base de datos local Room a través de AlbumDao (caché offline). Esta decisión evita que el ViewModel conozca el origen concreto de los datos, lo que reduce el acoplamiento entre capas y facilita las pruebas unitarias al permitir sustituir cualquier fuente por un doble de prueba sin modificar la lógica de presentación.
