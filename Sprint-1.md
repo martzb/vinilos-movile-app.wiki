@@ -43,5 +43,22 @@
 ### Diagrama de componentes
 <img width="4000" height="680" alt="Diagrama Componentes Vinilos (1)" src="https://github.com/user-attachments/assets/aed94251-6d4c-4a92-a49f-370eaa7cb4fc" />
 
+---
 
+## Evidencia de reuniones W1
 
+### Reunión semana 1 — Sprint 1
+
+- **Fecha:** 13 de Abril 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Asignación de historias
+2. Priorización y Distribución de tareas
+
+**Evidencia:** 
+https://drive.google.com/file/d/1wO5EgbsE2pFXa_i9fZA_c9rVdw3yBR5E/view
+
+---
