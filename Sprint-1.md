@@ -59,6 +59,6 @@
 2. Priorización y Distribución de tareas
 
 **Evidencia:** 
-https://drive.google.com/file/d/1wO5EgbsE2pFXa_i9fZA_c9rVdw3yBR5E/view
+https://drive.google.com/file/d/1CPIq2WrIAPWwtrsRxA3PJxedS8MgSd1h/view?usp=sharing
 
 ---
