@@ -61,6 +61,8 @@
 
 El proyecto cuenta con un pipeline de GitHub Actions que automatiza pruebas, construcción y publicación de releases.
 
+<img width="1010" height="525" alt="image" src="https://github.com/user-attachments/assets/73a7bd11-c561-4320-8c48-6db900955a36" />
+
 ### Flujo general
 
 ```
