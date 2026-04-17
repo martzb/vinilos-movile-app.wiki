@@ -61,7 +61,7 @@
 
 El proyecto cuenta con un pipeline de GitHub Actions que automatiza pruebas, construcción y publicación de releases.
 
-<img width="1010" height="625" alt="image" src="https://github.com/user-attachments/assets/73a7bd11-c561-4320-8c48-6db900955a36" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/73a7bd11-c561-4320-8c48-6db900955a36" />
 
 ### Flujo general
 
@@ -126,9 +126,9 @@ Los secrets de firma (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_
 
 ### Railway fork del repositorio
 
-<img width="1010" height="600" alt="image" src="https://github.com/user-attachments/assets/c6aa3e5c-835f-44de-8494-45ec64864b6f" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/c6aa3e5c-835f-44de-8494-45ec64864b6f" />
 
-<img width="1010" height="600" alt="image" src="https://github.com/user-attachments/assets/565a61e6-dcbd-4d4d-91b8-37a9a926d3b7" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/565a61e6-dcbd-4d4d-91b8-37a9a926d3b7" />
 
 ---
 
