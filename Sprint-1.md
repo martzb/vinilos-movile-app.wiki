@@ -132,6 +132,33 @@ Los secrets de firma (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_
 
 ---
 
+# Retrospectiva Starfish
+
+> **Iteración evaluada:** Inception
+> **Objetivo:** Analizar el desempeño del equipo durante la iteración inicial, identificando fortalezas, debilidades y oportunidades de mejora para optimizar el trabajo en las siguientes iteraciones.
+>
+> **Insumos utilizados:**
+> - Resultados de la coevaluación entre los miembros del equipo
+> - Percepción general del equipo sobre el proceso de trabajo
+
+---
+
+| Sección | Brian Martínez | David Rojas | Diego Rojas | Rubén Camargo |
+|---|---|---|---|---|
+| **Keep Doing** — Seguir haciendo | | | | |
+| **More of** — Hacer más | | | | |
+| **Less of** — Hacer menos | | | | |
+| **Stop Doing** — Dejar de hacer | | | | |
+| **Start Doing** — Empezar a hacer | | | | |
+
+---
+
+## Conclusión general
+
+> _Completar al finalizar la retrospectiva grupal._
+
+---
+
 ## Evidencia de reuniones W1
 
 ### Reunión semana 1 — Sprint 1
