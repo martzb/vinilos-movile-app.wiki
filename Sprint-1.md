@@ -57,6 +57,69 @@
 
 ---
 
+## Pipeline de integración continua
+
+El proyecto cuenta con un pipeline de GitHub Actions que automatiza pruebas, construcción y publicación de releases.
+
+### Flujo general
+
+```
+Push / PR a main o develop
+        ↓
+┌─────────────────────────┐
+│   JOB 1: Tests y Build  │
+│  · Compila el proyecto  │
+│  · Ejecuta unit tests   │
+│  · Ejecuta pruebas E2E  │
+│    (Espresso en emulador│
+│     API 34)             │
+└────────────┬────────────┘
+             │ (si tests pasan)
+             ▼
+┌─────────────────────────┐
+│  JOB 2: APK Release     │
+│  · Firma el APK con el  │
+│    keystore almacenado  │
+│    en GitHub Secrets    │
+│  · Verifica que el APK  │
+│    fue generado         │
+│  · Sube el APK como     │
+│    artefacto temporal   │
+└────────────┬────────────┘
+             │ (solo workflow_dispatch)
+             ▼
+┌─────────────────────────┐
+│  JOB 3: Release y Merge │
+│  · Incrementa versión   │
+│    en build.gradle.kts  │
+│  · Crea rama release_vX │
+│  · Merge release → main │
+│  · Crea GitHub Release  │
+│    con changelog auto   │
+│  · Adjunta el APK       │
+│    firmado al release   │
+│  · Merge main → develop │
+│  · Elimina rama release │
+└─────────────────────────┘
+```
+
+### Cuándo se ejecuta cada job
+
+| Evento | Tests y Build | APK Release Check | Release y Merge |
+|--------|:---:|:---:|:---:|
+| Push a `develop` | ✅ | ✅ | ❌ |
+| Push a `main` | ✅ | ✅ | ❌ |
+| Pull Request a `main` | ✅ | ✅ | ❌ |
+| Ejecución manual (`workflow_dispatch`) | ✅ | ✅ | ✅ |
+
+### APK instalable
+
+El APK generado en cada release está firmado con el keystore del proyecto y puede instalarse directamente en cualquier dispositivo Android habilitando **"Instalar desde fuentes desconocidas"** en Ajustes → Seguridad.
+
+Los secrets de firma (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`) están almacenados en GitHub Secrets y nunca se exponen en el código.
+
+---
+
 ## Evidencia de reuniones W1
 
 ### Reunión semana 1 — Sprint 1
