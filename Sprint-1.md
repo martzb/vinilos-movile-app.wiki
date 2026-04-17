@@ -122,6 +122,16 @@ Los secrets de firma (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_
 
 ---
 
+## Despliegue del backend
+
+### Railway fork del repositorio
+
+<img width="1010" height="625" alt="image" src="https://github.com/user-attachments/assets/c6aa3e5c-835f-44de-8494-45ec64864b6f" />
+
+<img width="1010" height="625" alt="image" src="https://github.com/user-attachments/assets/565a61e6-dcbd-4d4d-91b8-37a9a926d3b7" />
+
+---
+
 ## Evidencia de reuniones W1
 
 ### Reunión semana 1 — Sprint 1
