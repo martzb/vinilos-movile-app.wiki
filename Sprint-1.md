@@ -6,6 +6,8 @@
 
 Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulador Android API 34 dentro del pipeline CI. El reporte completo está disponible como artefacto del job **Tests y Build** en GitHub Actions.
 
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/2a1c4e2a-fe77-4bc0-8b37-4ad4a1994006" />
+
 ### Última ejecución exitosa
 
 | Campo | Valor |
