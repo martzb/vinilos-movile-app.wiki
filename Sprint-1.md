@@ -1,29 +1,5 @@
 ---
 
-## Reporte de pruebas Espresso
-
-Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulador Android API 34 dentro del pipeline CI. El reporte completo está disponible como artefacto del job **Tests y Build** en GitHub Actions.
-
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/2a1c4e2a-fe77-4bc0-8b37-4ad4a1994006" />
-
-### Última ejecución exitosa
-
-| Campo | Valor |
-|---|---|
-| **Job** | Tests y Build |
-| **Estado** | Passed |
-| **Artefacto** | `espresso-test-results` |
-| **Ruta del reporte** | `app/build/reports/androidTests/connected/index.html` |
-| **Retención** | 7 días |
-
-> El artefacto `espresso-test-results` se puede descargar directamente desde la pestaña **Actions → run → Artifacts** en GitHub, o con:
-> ```bash
-> gh run download <RUN_ID> --name espresso-test-results --dir ./espresso-report
-> open espresso-report/app/build/reports/androidTests/connected/index.html
-> ```
-
----
-
 ## Release v1.0.0
 
 Publicado automáticamente por el pipeline CI tras la ejecución manual.
@@ -233,7 +209,30 @@ Día 7 - Video Final :active, a7, after a6, 1d
 * **PASA:** El Monkey no arroja crash, los scripts de Kraken llegan al final del flujo y la app mantiene el estado esperado en VRT.
 * **FALLA:** El emulador muestra el diálogo "App not responding" o se detecta una `FATAL EXCEPTION` en los logs del sistema.
 ---
-## Backlog Jira Express (Hitos Realizados)
+## 6. Reporte de pruebas Espresso
+
+Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulador Android API 34 dentro del pipeline CI. El reporte completo está disponible como artefacto del job **Tests y Build** en GitHub Actions.
+
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/2a1c4e2a-fe77-4bc0-8b37-4ad4a1994006" />
+
+### Última ejecución exitosa
+
+| Campo | Valor |
+|---|---|
+| **Job** | Tests y Build |
+| **Estado** | Passed |
+| **Artefacto** | `espresso-test-results` |
+| **Ruta del reporte** | `app/build/reports/androidTests/connected/index.html` |
+| **Retención** | 7 días |
+
+> El artefacto `espresso-test-results` se puede descargar directamente desde la pestaña **Actions → run → Artifacts** en GitHub, o con:
+> ```bash
+> gh run download <RUN_ID> --name espresso-test-results --dir ./espresso-report
+> open espresso-report/app/build/reports/androidTests/connected/index.html
+> ```
+
+---
+## Backlog Express (Hitos Realizados)
 | ID | Tarea | Estado |
 | :--- | :--- | :--- |
 | `[QA-01]` | Definir los 5 escenarios Gherkin (Catálogo y Detalle) | Completado |
