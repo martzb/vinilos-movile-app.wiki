@@ -1,5 +1,3 @@
-# Sprint 1
-
 ---
 
 ## Reporte de pruebas Espresso
