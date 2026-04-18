@@ -159,6 +159,74 @@ Los secrets de firma (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_
 
 ---
 
+# Estrategia de Pruebas
+**Recurso:** 1 Laptop de Desarrollo + Emulador Android (AVD)
+---
+## 1. Alcance Crítico (Foco en el Core)
+Para garantizar la entrega completa en una semana, el equipo se ha enfocado estrictamente en las siguientes historias de usuario (Flujo de solo lectura):
+* **HU01 - Consultar catálogo de álbumes:** Visualización y carga de lista desde la API.
+* **HU02 - Ver detalle de un álbum:** Navegación e información extendida (incluyendo tracks).
+*(Nota: Escenarios de Login y Creación fueron excluidos del alcance crítico).*
+---
+## 2. Configuración "Granja Virtual"
+Para cubrir la "fragmentación" de dispositivos, se han configurado y validado las pruebas sobre 3 perfiles secuenciales:
+* **Perfil "Standard":** Pantalla mediana (ej. Pixel 7), 4GB RAM, Android 13.
+* **Perfil "Old Gen":** Pantalla pequeña (ej. Nexus 5), poca RAM (1GB), Android 9.
+* **Perfil "High End":** Pantalla grande/Tableta, 8GB RAM, Android 14.
+---
+## 3. El Componente TNT (Ejecución Secuencial)
+Debido a la restricción de hardware (1 Laptop), todas las pruebas (Monkey y VRT) se ejecutaron de forma serializada, encendiendo y apagando cada emulador de la Granja Virtual.
+| Nivel | Técnica | Herramienta | Objetivo |
+| :--- | :--- | :--- | :--- |
+| **Sistema** | Monkey Testing | Android Monkey | 1 sesión de 2,000 eventos (throttle 250ms) por cada perfil para certificar resiliencia en memoria. |
+| **Sistema** | E2E (BDD) | Kraken | 5 escenarios core escritos en Gherkin (adaptados con IDs reales) para validación de UI. |
+| **Manual** | VRT (Visual Regression) | Humano / ADB | Captura de Línea Base (`vrt-baseline`) en los 3 perfiles para comparar UI. |
+*(Nota: Faker.js e inyección de datos dinámicos fue omitido al ser flujos de solo lectura).*
+---
+## 4. Plan de Acción Diario (Cronograma Real Ejecutado)
+### Cronograma de 7 Días
+```mermaid
+gantt
+dateFormat YYYY-MM-DD
+axisFormat %d-%m
+section Setup
+Día 1 - Gherkin y Setup :done, a1, 2026-04-12, 1d
+section Ejecución
+Día 2 - Robustez Monkey :done, a2, after a1, 1d
+Día 3 - Scripting Kraken :done, a3, after a2, 1d
+Día 4 - Data Faker (OMITIDO) :done, a4, after a3, 1d
+Día 5 - VRT Manual :done, a5, after a4, 1d
+section Cierre
+Día 6 - Wiki (OMITIDO) :done, a6, after a5, 1d
+Día 7 - Video Final :active, a7, after a6, 1d
+```
+* **Día 1: Setup y Gherkin.** **[Completado]** Se escribieron los 5 escenarios `.feature` basados en HU01 y HU02.
+* **Día 2: Robustez.** **[Completado]** Ejecución del Monkey Test (2,000 eventos) en los 3 emuladores sin presentar FATAL EXCEPTION.
+* **Día 3: Scripting Kraken.** **[Completado]** Codificación de los Steps técnicos usando los IDs reales de Android (ej. `card_visitor`).
+* **Día 4: Data Integration.** **[Omitido]** No aplica, ya que HU01 y HU02 son flujos de lectura.
+* **Día 5: VRT Manual.** **[Completado]** Se extrajeron exitosamente las 3 carpetas de Línea Base Visual (`vrt-baseline-standard`, `old-gen`, `high-end`).
+* **Día 6: Wiki y Arquitectura.** **[Omitido]** La documentación MVVM ya existe y se gestiona externamente.
+* **Día 7: Cierre.** **[Pendiente]** El APK se delega a un pipeline automático (CI/CD). Pendiente únicamente grabar el video demostrativo.
+---
+## 5. Oráculo de Decisión (Falla/Pasa)
+* **PASA:** El Monkey no arroja crash, los scripts de Kraken llegan al final del flujo y la app mantiene el estado esperado en VRT.
+* **FALLA:** El emulador muestra el diálogo "App not responding" o se detecta una `FATAL EXCEPTION` en los logs del sistema.
+---
+## Backlog Jira Express (Hitos Realizados)
+| ID | Tarea | Estado |
+| :--- | :--- | :--- |
+| `[QA-01]` | Definir los 5 escenarios Gherkin (Catálogo y Detalle) | Completado |
+| `[AUTO-01]` | Scripting Kraken (Mapeo de IDs reales) | Completado |
+| `[QA-02]` | Pruebas de Robustez (Monkey en 3 emuladores) | Completado |
+| `[QA-03]` | VRT Manual (Extracción de baselines en 3 emuladores) | Completado |
+| `[DOC-01]` | Grabar video demostrativo de los flujos E2E | Pendiente |
+---
+> [!TIP]
+> **Aceleración mediante CI/CD:**
+> Las compilaciones del APK se encuentran delegadas a un pipeline de integración continua, lo cual elimina el esfuerzo manual del Día 7, dejando espacio exclusivamente para la creación del material audiovisual final.
+
+---
+
 ## Evidencia de reuniones W1
 
 ### Reunión semana 1 — Sprint 1
