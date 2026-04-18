@@ -192,7 +192,7 @@ Día 7 - Video Final :active, a7, after a6, 1d
 | `[AUTO-01]` | Scripting Kraken (Mapeo de IDs reales) | Completado |
 | `[QA-02]` | Pruebas de Robustez (Monkey en 3 emuladores) | Completado |
 | `[QA-03]` | VRT Manual (Extracción de baselines en 3 emuladores) | Completado |
-| `[DOC-01]` | Grabar video demostrativo de los flujos E2E | Pendiente |
+| `[DOC-01]` | Grabar video demostrativo de los flujos E2E | Completado |
 ---
 > [!TIP]
 > **Aceleración mediante CI/CD:**
