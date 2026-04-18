@@ -1,5 +1,58 @@
 # Sprint 1
 
+---
+
+## Reporte de pruebas Espresso
+
+Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulador Android API 34 dentro del pipeline CI. El reporte completo está disponible como artefacto del job **Tests y Build** en GitHub Actions.
+
+### Última ejecución exitosa
+
+| Campo | Valor |
+|---|---|
+| **Job** | Tests y Build |
+| **Estado** | Passed |
+| **Artefacto** | `espresso-test-results` |
+| **Ruta del reporte** | `app/build/reports/androidTests/connected/index.html` |
+| **Retención** | 7 días |
+
+> El artefacto `espresso-test-results` se puede descargar directamente desde la pestaña **Actions → run → Artifacts** en GitHub, o con:
+> ```bash
+> gh run download <RUN_ID> --name espresso-test-results --dir ./espresso-report
+> open espresso-report/app/build/reports/androidTests/connected/index.html
+> ```
+
+---
+
+## Release v1.0.0
+
+Publicado automáticamente por el pipeline CI tras la ejecución manual (`workflow_dispatch`).
+
+### Información del release
+
+| Campo | Valor |
+|---|---|
+| **Tag** | `v1.0.0` |
+| **Publicado** | 18 de Abril 2026 |
+| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0) |
+| **APK firmado** | `app-release.apk` (5.71 MB) |
+| **Generado por** | github-actions[bot] |
+
+### What's Changed
+
+- HU02 fragmento detalle album por **@DRJ244** en [#38](https://github.com/martzb/vinilos-movile-app/pull/38)
+- Feat (navegacionDetalleAlbum): Frontend por **@DRJ244** en [#39](https://github.com/martzb/vinilos-movile-app/pull/39)
+
+### Instalación del APK
+
+El APK está firmado con el keystore del proyecto y puede instalarse en cualquier dispositivo Android:
+
+1. Descarga `app-release.apk` desde el [release v1.0.0](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0)
+2. En el dispositivo: **Ajustes → Seguridad → Instalar desde fuentes desconocidas**
+3. Abre el archivo `.apk` descargado e instala
+
+---
+
 ## Tareas del Sprint
 
 ### HU01 – Consultar catálogo de álbumes
