@@ -244,3 +244,17 @@ Día 7 - Video Final :active, a7, after a6, 1d
 https://drive.google.com/file/d/1CPIq2WrIAPWwtrsRxA3PJxedS8MgSd1h/view?usp=sharing
 
 ---
+### Reunión semana 1 — Sprint 1
+
+- **Fecha:** 18 de Abril 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+-
+
+**Evidencia:** 
+
+---
+
