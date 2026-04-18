@@ -231,6 +231,9 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 > open espresso-report/app/build/reports/androidTests/connected/index.html
 > ```
 
+## Grabación demostración de pruebas
+[Evidencia](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0)
+
 ---
 ## Backlog Express (Hitos Realizados)
 | ID | Tarea | Estado |
