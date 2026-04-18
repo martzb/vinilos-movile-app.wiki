@@ -272,7 +272,12 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 
 ## Conclusión general
 
-> _Completar al finalizar la retrospectiva grupal._
+El equipo demostró capacidad técnica para entregar las historias del Sprint 1 en tiempo, 
+pero identificó como área de mejora prioritaria la **comunicación continua durante la ejecución**. 
+La tendencia al trabajo individual generó silos de conocimiento y redujo la sinergia entre miembros. 
+Para el siguiente sprint, el equipo se compromete a socializar avances y bloqueos de forma frecuente, 
+practicar pair programming en tareas complejas y distribuir más equitativamente las decisiones técnicas, 
+con el objetivo de construir un equipo más cohesionado y con conocimiento compartido.
 
 ---
 
