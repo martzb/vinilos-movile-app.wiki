@@ -232,7 +232,7 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 > ```
 
 ## Grabación demostración de pruebas
-[Evidencia](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0)
+[Evidencia](https://drive.google.com/file/d/1qXSa3phAllhw8OutEfrm2IOj_kLtiz3Z/view?usp=share_link)
 
 ---
 ## Backlog Express (Hitos Realizados)
