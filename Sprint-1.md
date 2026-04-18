@@ -132,33 +132,6 @@ Los secrets de firma (`KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_
 
 ---
 
-# Retrospectiva Starfish
-
-> **Iteración evaluada:** Inception
-> **Objetivo:** Analizar el desempeño del equipo durante la iteración inicial, identificando fortalezas, debilidades y oportunidades de mejora para optimizar el trabajo en las siguientes iteraciones.
->
-> **Insumos utilizados:**
-> - Resultados de la coevaluación entre los miembros del equipo
-> - Percepción general del equipo sobre el proceso de trabajo
-
----
-
-| Sección | Brian Martínez | David Rojas | Diego Rojas | Rubén Camargo |
-|---|---|---|---|---|
-| **Keep Doing** — Seguir haciendo | | | | |
-| **More of** — Hacer más | | | | |
-| **Less of** — Hacer menos | | | | |
-| **Stop Doing** — Dejar de hacer | | | | |
-| **Start Doing** — Empezar a hacer | | | | |
-
----
-
-## Conclusión general
-
-> _Completar al finalizar la retrospectiva grupal._
-
----
-
 # Estrategia de Pruebas
 **Recurso:** 1 Laptop de Desarrollo + Emulador Android (AVD)
 ---
@@ -224,6 +197,33 @@ Día 7 - Video Final :active, a7, after a6, 1d
 > [!TIP]
 > **Aceleración mediante CI/CD:**
 > Las compilaciones del APK se encuentran delegadas a un pipeline de integración continua, lo cual elimina el esfuerzo manual del Día 7, dejando espacio exclusivamente para la creación del material audiovisual final.
+
+---
+
+# Retrospectiva Starfish
+
+> **Iteración evaluada:** Inception
+> **Objetivo:** Analizar el desempeño del equipo durante la iteración inicial, identificando fortalezas, debilidades y oportunidades de mejora para optimizar el trabajo en las siguientes iteraciones.
+>
+> **Insumos utilizados:**
+> - Resultados de la coevaluación entre los miembros del equipo
+> - Percepción general del equipo sobre el proceso de trabajo
+
+---
+
+| Sección | Brian Martínez | David Rojas | Diego Rojas | Rubén Camargo |
+|---|---|---|---|---|
+| **Keep Doing** — Seguir haciendo | | | | |
+| **More of** — Hacer más | | | | |
+| **Less of** — Hacer menos | | | | |
+| **Stop Doing** — Dejar de hacer | | | | |
+| **Start Doing** — Empezar a hacer | | | | |
+
+---
+
+## Conclusión general
+
+> _Completar al finalizar la retrospectiva grupal._
 
 ---
 
