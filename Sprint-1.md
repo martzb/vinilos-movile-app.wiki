@@ -262,7 +262,7 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 
 | Sección | Brian Martínez | David Rojas | Diego Rojas | Rubén Camargo |
 |---|---|---|---|---|
-| **Keep Doing** — Seguir haciendo | - Realizar las tareas a su debido tiempo| - Realizar las tareas a su debido tiempo <br> -Informar por posibles retrasos |-Mantener el enfoque para resolver problemas técnicos <br> -Seguir documentando con la misma claridad |  |
+| **Keep Doing** — Seguir haciendo | - Realizar las tareas a su debido tiempo| - Realizar las tareas a su debido tiempo <br> -Informar por posibles retrasos |-Mantener el enfoque para resolver problemas técnicos <br> -Seguir documentando con la misma claridad | - Liderar la definición técnica del proyecto (pipeline CI/CD, arquitectura, backlog) <br> - Documentar decisiones con alto nivel de detalle y claridad |
 | **More of** — Hacer más | - Atender a tiempo las tareas asignadas | -Tener mas iniciativa en el planteamiento de las actividades |-Participar mas activamente en discusiones técnicas del equipo <br> -Proponer mas mejoras en procesos o arquitectura | |
 | **Less of** — Hacer menos | - No esperar el fin de semana para realizar las tareas | -No dialogar tanto con el equipo, ya que reduce la sinergia en el desarrollo de las actividades |-Reducir el sobreanálisis o sobreesfuerzo en tareas que no lo requiere<br> -Evitar aislarnos demasiado en el trabajo individual | |
 | **Stop Doing** — Dejar de hacer | - No verificar las entregas asignadas | -No pedir ayuda en tareas, para terminar las tareas mas rapidamente |-No dejar tareas abiertas sin visibilidad para el equipo<br> -No recargar el trabajo buscando un mejor balance entre todos | |
