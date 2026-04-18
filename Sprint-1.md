@@ -203,7 +203,9 @@ Día 7 - Video Final :active, a7, after a6, 1d
 # Retrospectiva Starfish
 
 > **Iteración evaluada:** Inception
+
 > **Objetivo:** Analizar el desempeño del equipo durante la iteración inicial, identificando fortalezas, debilidades y oportunidades de mejora para optimizar el trabajo en las siguientes iteraciones.
+
 >
 > **Insumos utilizados:**
 > - Resultados de la coevaluación entre los miembros del equipo
@@ -213,11 +215,11 @@ Día 7 - Video Final :active, a7, after a6, 1d
 
 | Sección | Brian Martínez | David Rojas | Diego Rojas | Rubén Camargo |
 |---|---|---|---|---|
-| **Keep Doing** — Seguir haciendo | | | | |
-| **More of** — Hacer más | | | | |
-| **Less of** — Hacer menos | | | | |
-| **Stop Doing** — Dejar de hacer | | | | |
-| **Start Doing** — Empezar a hacer | | | | |
+| **Keep Doing** — Seguir haciendo | | |-Mantener el enfoque para resolver problemas técnicos -Seguir documentando con la misma claridad - |  |
+| **More of** — Hacer más | | |-Participar mas activamente en discusiones técnicas del equipo -Proponer mas mejoras en procesos o arquitectura | |
+| **Less of** — Hacer menos | | |-Reducir el sobreanálisis o sobreesfuerzo en tareas que no lo requiere -Evitar aislarnos demasiado en el trabajo individual | |
+| **Stop Doing** — Dejar de hacer | | |-No dejar tareas abiertas sin visibilidad para el equipo -No recargar el trabajo buscando un mejor balance entre todos | |
+| **Start Doing** — Empezar a hacer | | |-Comunicar avances y bloqueos de forma más seguida -Pedir feedback de forma temprana | |
 
 ---
 
