@@ -179,7 +179,7 @@ Día 7 - Video Final :active, a7, after a6, 1d
 * **Día 4: Data Integration.** **[Omitido]** No aplica, ya que HU01 y HU02 son flujos de lectura.
 * **Día 5: VRT Manual.** **[Completado]** Se extrajeron exitosamente las 3 carpetas de Línea Base Visual (`vrt-baseline-standard`, `old-gen`, `high-end`).
 * **Día 6: Wiki y Arquitectura.** **[Omitido]** La documentación MVVM ya existe y se gestiona externamente.
-* **Día 7: Cierre.** **[Pendiente]** El APK se delega a un pipeline automático (CI/CD). Pendiente únicamente grabar el video demostrativo.
+* **Día 7: Cierre.** **[Completado]** El APK se delega a un pipeline automático (CI/CD) y la demostración está finalizado.
 ---
 ## 5. Oráculo de Decisión (Falla/Pasa)
 * **PASA:** El Monkey no arroja crash, los scripts de Kraken llegan al final del flujo y la app mantiene el estado esperado en VRT.
