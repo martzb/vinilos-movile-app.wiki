@@ -2,7 +2,7 @@
 
 ## Release v1.0.0
 
-Publicado automáticamente por el pipeline CI tras la ejecución manual.
+Publicado automáticamente por el pipeline CI.
 
 ### Información del release
 
