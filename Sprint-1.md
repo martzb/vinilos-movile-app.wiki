@@ -26,7 +26,7 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 
 ## Release v1.0.0
 
-Publicado automáticamente por el pipeline CI tras la ejecución manual (`workflow_dispatch`).
+Publicado automáticamente por el pipeline CI tras la ejecución manual.
 
 ### Información del release
 
@@ -37,11 +37,6 @@ Publicado automáticamente por el pipeline CI tras la ejecución manual (`workfl
 | **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0) |
 | **APK firmado** | `app-release.apk` (5.71 MB) |
 | **Generado por** | github-actions[bot] |
-
-### What's Changed
-
-- HU02 fragmento detalle album por **@DRJ244** en [#38](https://github.com/martzb/vinilos-movile-app/pull/38)
-- Feat (navegacionDetalleAlbum): Frontend por **@DRJ244** en [#39](https://github.com/martzb/vinilos-movile-app/pull/39)
 
 ### Instalación del APK
 
