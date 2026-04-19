@@ -282,6 +282,9 @@ Para el siguiente sprint, el equipo se compromete a socializar avances y bloqueo
 practicar pair programming en tareas complejas y distribuir más equitativamente las decisiones técnicas, 
 con el objetivo de construir un equipo más cohesionado y con conocimiento compartido.
 
+**Evidencia**
+https://drive.google.com/file/d/11K6eyeg0clLJRjDGxllgyYWJqiwE6hIx/view?usp=sharing
+
 ---
 
 ## Evidencia de reuniones W1
@@ -309,9 +312,11 @@ https://drive.google.com/file/d/1CPIq2WrIAPWwtrsRxA3PJxedS8MgSd1h/view?usp=shari
 - **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
 
 **Agenda:**
--
+1. Entrega parcial de tareas asignadas
+2. Revisión del CI/CD y set de pruebas 
 
 **Evidencia:** 
 https://drive.google.com/file/d/1MQvNlzJ0dvj4QpOluv72498HJt9xPT0C/view?usp=share_link
+
 ---
 
