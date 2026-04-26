@@ -335,4 +335,31 @@ https://drive.google.com/file/d/1CPIq2WrIAPWwtrsRxA3PJxedS8MgSd1h/view?usp=shari
 https://drive.google.com/file/d/1MQvNlzJ0dvj4QpOluv72498HJt9xPT0C/view?usp=share_link
 
 ---
+### Reunión semana 2 — Sprint 1
+
+- **Fecha:** 24 de Abril 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Revisión de rubrica y errores encontrados en los modulos del sprint 1
+
+**Evidencia:** 
+
+https://drive.google.com/file/d/1rX0SeJgshFGx2FMyDhPHXyrBhkATQOrZ/view?usp=sharing
+
+---
+### Reunión semana 2 — Sprint 1
+
+- **Fecha:** 26 de Abril 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Corrección del Issue de superposición de botones
+
+**Evidencia:** 
+https://drive.google.com/file/d/13aFYvBfZfChadQvFEebzIz7VzF630J-2/view?usp=sharing
 
