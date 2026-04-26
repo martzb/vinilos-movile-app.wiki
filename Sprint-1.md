@@ -34,7 +34,7 @@ Publicado automáticamente por el pipeline CI.
 
 El APK está firmado con el keystore del proyecto y puede instalarse en cualquier dispositivo Android:
 
-1. Descarga `app-release.apk` desde el [release v1.0.0](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.0)
+1. Descarga `app-release.apk` desde el [release v1.0.1](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.1)
 2. En el dispositivo: **Ajustes → Seguridad → Instalar desde fuentes desconocidas**
 3. Abre el archivo `.apk` descargado e instala
 
