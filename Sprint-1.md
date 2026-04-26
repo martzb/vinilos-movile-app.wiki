@@ -358,7 +358,8 @@ https://drive.google.com/file/d/1rX0SeJgshFGx2FMyDhPHXyrBhkATQOrZ/view?usp=shari
 - **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
 
 **Agenda:**
-1. Corrección del Issue de superposición de botones
+1. Corrección del Issue de superposición de botones}
+2. Creacion Realise v1.0.1
 
 **Evidencia:** 
 https://drive.google.com/file/d/13aFYvBfZfChadQvFEebzIz7VzF630J-2/view?usp=sharing
