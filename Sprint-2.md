@@ -50,7 +50,7 @@ Publicado automáticamente por el pipeline CI.
 
 ### Sonar Qube
 
-Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor facilidad
+Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor facilidad a continuación se visualiza el estado general en calidad del aplicativo: 
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/3e868254-2237-4532-9446-066765318467" />
 
