@@ -358,7 +358,7 @@ Evidencia [insertar enlace del meet de retrospectiva starfish]
 2. Priorización y Distribución de tareas
 
 **Evidencia:** 
-https://drive.google.com/file/d/1CPIq2WrIAPWwtrsRxA3PJxedS8MgSd1h/view?usp=sharing
+https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=sharing
 
 ---
 ### Reunión semana 3 — Sprint 1
