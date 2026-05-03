@@ -375,9 +375,9 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 
 # Retrospectiva Starfish
 
-> **Iteración evaluada:** Inception
+> **Iteración evaluada:** Sprint 1
 
-> **Objetivo:** Analizar el desempeño del equipo durante la iteración inicial, identificando fortalezas, debilidades y oportunidades de mejora para optimizar el trabajo en las siguientes iteraciones.
+> **Objetivo:** Analizar el desempeño del equipo durante la iteración, identificando fortalezas, debilidades y oportunidades de mejora para optimizar el trabajo en las siguientes iteraciones.
 
 >
 > **Insumos utilizados:**
