@@ -50,7 +50,8 @@ Publicado automáticamente por el pipeline CI.
 
 ### Sonar Qube
 
-Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor facilidad a continuación se visualiza el estado general en calidad del aplicativo: 
+Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor facilidad 
+a continuación se visualiza el estado general en calidad del aplicativo:
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/5fa6a44a-0631-463d-a4ad-3418b8bc0bf6" />
 
@@ -83,6 +84,22 @@ Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor 
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/702ef1f7-84e0-4513-903f-e51731c4394c" />
 
+**Coverage on New Code: 86.21%** — sobre 19 nuevas líneas a cubrir.
+
+| Archivo | Cobertura | Líneas sin cubrir |
+|---|---|---|
+| `AlbumRecentAdapter.kt` | 0.0% | 1 |
+| `AlbumTrendingAdapter.kt` | 0.0% | 1 |
+| `AlbumDisplayUtils.kt` | 86.7% | 0 |
+| `AlbumViewModel.kt` | 100% | 0 |
+| `CollectorViewModel.kt` | 100% | 0 |
+| `MusicianDetailViewModel.kt` | 100% | 0 |
+| `MusicianViewModel.kt` | 100% | 0 |
+
+> Las 2 líneas sin cubrir en `AlbumRecentAdapter` y `AlbumTrendingAdapter` corresponden
+> al método `onCreateViewHolder`, que requiere un contexto de UI real (instrumentado) y
+> no puede cubrirse con unit tests puros.
+
 ---
 
 ### Quality Gate Status
@@ -103,19 +120,26 @@ El evento registrado por SonarCloud fue: **"Quality Gate: Green (was Red)"**.
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/e21758ef-72f3-4789-a7bb-2f2ee723739b" />
 
-El gráfico muestra un salto abrupto en las líneas cubiertas ("Covered Lines") alrededor de las 10:00 AM, pasando de ~0 a ~300 líneas. Ese punto corresponde exactamente al push del commit con los 83 tests nuevos. Las "Lines to Cover" se mantuvieron estables (~480), lo que confirma que no se eliminó código sino que se aumentó la cobertura.
+El gráfico muestra un salto en la cobertura de líneas alrededor de las 10:45 AM del 3 de mayo,
+pasando de 0% a ~30%, punto que corresponde al push del commit con los 83 tests nuevos y al
+evento **"Quality Gate: Green (was Red)"**. La cobertura se mantiene estable hasta las 5:44 PM.
 
 ### Issues
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/53921bb9-9586-4ac4-b895-9ce5f5ade13c" />
 
-El proyecto pasó de **4 issues a 0** tras el análisis. El issue eliminado fue el dead code detectado por el compilador en `AlbumDisplayUtils.kt`: el check `first is Map<*, *>` que siempre evaluaba a `false` porque `performers` ya está tipado como `List<Performer>`.
+El proyecto inició con **4 issues**, bajó a **2** tras correcciones intermedias, y cerró el
+sprint en **0 issues activos**. Los 2 últimos issues fueron Code Smell (Major) en
+`AlbumDisplayUtils.kt` — el operador `?:` innecesario en las líneas 8 y 14, corregido
+reemplazando `?: return` por `.orEmpty()` para manejar correctamente `performers: null`
+proveniente de la API REST.
 
 ### Security Issues
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/77d5a58b-2af8-4bf4-b56b-9134e4dce0be" />
 
-Línea plana en **0** durante todo el historial del proyecto. No se introdujeron ni existían vulnerabilidades de seguridad.
+Línea plana en **0** durante todo el historial del proyecto. No se introdujeron ni existían
+vulnerabilidades de seguridad.
 
 ### Duplicated Lines
 
