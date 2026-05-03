@@ -138,3 +138,7 @@ La co-rutina ejecuta repository.getMusicians() en segundo plano. El resultado se
 ```
 
 La corutina ejecuta repository.getMusician(musicianId) en un hilo de fondo. El resultado se asigna a _musician. El detalle de un artista se carga de forma fluida, permitiendo que el usuario siga interactuando con la aplicación mientras se descargan los datos.
+
+### Beneficios
+
+El uso de co-rutinas en los ViewModels garantiza que la aplicación mantenga una interfaz fluida y responsiva, incluso cuando se realizan operaciones intensivas como la descarga de portadas o la consulta de listas completas de álbumes. Al delegar estas tareas a hilos de fondo mediante co-rutinas, el usuario puede seguir navegando sin interrupciones, lo que mejora la percepción de calidad y usabilidad.
