@@ -317,6 +317,45 @@ Día 7 - Video Final :active, a7, after a6, 1d
 
 ## 6. Reporte de pruebas Espresso
 
+Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulador Android API 34 dentro del pipeline CI. El reporte completo está disponible como artefacto del job **Tests y Build** en GitHub Actions.
+
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/d808296e-1427-4816-9e49-6315aa6a56de" />
+
+### Última ejecución exitosa
+
+| Campo | Valor |
+|---|---|
+| **Job** | Tests y Build |
+| **Estado** | Passed |
+| **Total de tests** | 24 |
+| **Failures** | 0 |
+| **Skipped** | 0 |
+| **Duración** | 2m 13.09s |
+| **Tasa de éxito** | 100% |
+| **Artefacto** | `espresso-test-results` |
+| **Ruta del reporte** | `app/build/reports/androidTests/connected/index.html` |
+| **Generado por** | Gradle 8.13 — May 3, 2026, 10:48:21 PM |
+| **Retención** | 7 días |
+
+### Clases de prueba ejecutadas
+
+| Clase | Tests | Failures | Skipped | Duración | Éxito |
+|---|---|---|---|---|---|
+| `AlbumDetailScreenTest` | 3 | 0 | 0 | 31.013s | 100% |
+| `AlbumListScreenTest` | 6 | 0 | 0 | 23.203s | 100% |
+| `CollectorListScreenTest` | 3 | 0 | 0 | 14.216s | 100% |
+| `ExampleInstrumentedTest` | 1 | 0 | 0 | 0.034s | 100% |
+| `MusicianDetailScreenTest` | 3 | 0 | 0 | 45.677s | 100% |
+| `MusicianListScreenTest` | 3 | 0 | 0 | 14.119s | 100% |
+| `WelcomeScreenTest` | 5 | 0 | 0 | 4.828s | 100% |
+
+> El artefacto `espresso-test-results` se puede descargar directamente desde la pestaña **Actions → run → Artifacts** en GitHub, o con:
+> ```bash
+> gh run download <RUN_ID> --name espresso-test-results --dir ./espresso-report
+> open espresso-report/app/build/reports/androidTests/connected/index.html
+> ```
+
+
 falta
 
 ## Grabación demostración de pruebas
