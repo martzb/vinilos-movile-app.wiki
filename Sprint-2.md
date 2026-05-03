@@ -83,16 +83,13 @@ Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor 
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/702ef1f7-84e0-4513-903f-e51731c4394c" />
 
-
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
-
 ---
 
 ### Quality Gate Status
 
 El Quality Gate pasó por tres estados durante el historial del proyecto hasta quedar en verde:
 
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/bec364e7-2e37-4631-ac3e-1a5298d0367d" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/23ddd1ac-961c-4dde-a381-286541b4c65d" />
 
 | Estado | Descripción |
 |---|---|
@@ -104,25 +101,25 @@ El evento registrado por SonarCloud fue: **"Quality Gate: Green (was Red)"**.
 
 ### Coverage — Líneas cubiertas
 
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/ed5fc3f2-9d8e-4905-9ff0-f988fc712343" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/e21758ef-72f3-4789-a7bb-2f2ee723739b" />
 
 El gráfico muestra un salto abrupto en las líneas cubiertas ("Covered Lines") alrededor de las 10:00 AM, pasando de ~0 a ~300 líneas. Ese punto corresponde exactamente al push del commit con los 83 tests nuevos. Las "Lines to Cover" se mantuvieron estables (~480), lo que confirma que no se eliminó código sino que se aumentó la cobertura.
 
 ### Issues
 
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/92e5f9e4-20a1-4938-9b54-76ebea98b21c" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/53921bb9-9586-4ac4-b895-9ce5f5ade13c" />
 
 El proyecto pasó de **4 issues a 0** tras el análisis. El issue eliminado fue el dead code detectado por el compilador en `AlbumDisplayUtils.kt`: el check `first is Map<*, *>` que siempre evaluaba a `false` porque `performers` ya está tipado como `List<Performer>`.
 
 ### Security Issues
 
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/0034ee68-b287-4da3-8c61-9c57a8398582" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/77d5a58b-2af8-4bf4-b56b-9134e4dce0be" />
 
 Línea plana en **0** durante todo el historial del proyecto. No se introdujeron ni existían vulnerabilidades de seguridad.
 
 ### Duplicated Lines
 
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/e0fa05de-97d2-4a23-ba78-ac1f530b18f6" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/0982daed-630a-49af-9358-91bf6c21ddc8" />
 
 Línea plana en **0** durante todo el historial. No hay código duplicado en el proyecto.
 
