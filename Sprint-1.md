@@ -329,8 +329,16 @@ Dia | Trabajo   estimado | trabajo   ejecutado
 
 <img width="1530" height="825" alt="image" src="https://github.com/user-attachments/assets/d555cfc1-7a54-491f-bd9b-40cefad652fa" />
 
+### Calculo de velocidad
 
-
+Nº Horas   por Semana | 10
+-- | --
+Nº Semanas | 2
+Nº de Desarrolladores | 4
+Horas_HUBase=8 | 8
+PHU_HUBase=4 | 4
+Horas   asignadas(N horas * N semanas *  N   desarrolladores) | 80
+Velocidad | 40
 
 ---
 
