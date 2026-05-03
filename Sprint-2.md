@@ -1,5 +1,23 @@
 # Sprint 2
 
+---
+
+## Release v1.0.1
+
+Publicado automáticamente por el pipeline CI.
+
+### Información del release
+
+| Campo | Valor |
+|---|---|
+| **Tag** | `v1.0.1` |
+| **Publicado** | 26 de Abril 2026 |
+| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.1](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.1) |
+| **APK firmado** | `app-release.apk` (5.71 MB) |
+| **Generado por** | github-actions[bot] |
+
+---
+
 ## Tareas del Sprint
 
 ### HU03 – Consultar listado de artistas
