@@ -296,7 +296,7 @@ Día 7 - Video Final :active, a7, after a6, 1d
 falta
 
 ## Grabación demostración de pruebas
-[insertar video]
+[Video de demonstration de pruebas](https://drive.google.com/file/d/1xvpSHfGIKasekcD97VuvudivrI26m-Ny/view?usp=sharing)
 
 ## Backlog Jira Express (Hitos Realizados)
 | ID | Tarea | Estado |
