@@ -329,7 +329,7 @@ falta
 | Sección | Brian Martínez | David Rojas | Diego Rojas | Ruben Camargo |
 |---|---|---|---|---|
 | **Keep Doing** — Seguir haciendo | Realizar las tareas a su debido tiempo | Seguir revisando el código paso a paso y validando cada cambio antes de avanzar | Seguir trabajando de forma proactiva | Mantener el ritmo de entrega temprana |
-| **More of** — Hacer más | Atender a tiempo las tareas asignadas | Dedicar más tiempo a documentar lo que hacemos | Prestar más atencion a las dependencias |  |
+| **More of** — Hacer más | Atender a tiempo las tareas asignadas | Dedicar más tiempo a documentar lo que hacemos | Prestar más atencion a las dependencias | Escribir documentación técnica de lo que implementa |
 | **Less of** — Hacer menos | No esperar el fin de semana para realizar las tareas | Evitar adelantarme a pasos futuros sin haber cerrado bien los actuales | Deploy sin las pruebas necesarias | Esperar a las reuniones semanales para compartir avances |
 | **Stop Doing** — Dejar de hacer | No verificar las entregas asignadas | Dejar de pasar por alto detalles importantes en las pruebas o documentación | Pasar por alto detalles técnicos adicionales relevantes al criterio de evaluación| No pedir retroalimentación del equipo |
 | **Start Doing** — Empezar a hacer | Comunicar avances a tiempo | Empezar a organizar pruebas más constantes en dispositivos de gama baja, y escribir la documentación de forma clara | Escribir mejor la documentación relacionada a las pruebas | Documentar el trabajo realizado para que el equipo lo entienda |
