@@ -52,12 +52,12 @@ Publicado automáticamente por el pipeline CI.
 
 ### Pipeline de análisis
 
-<img width="1010" height="600" alt="image" src="https://github.com/user-attachments/assets/b1c09ea2-324c-4750-981c-63398f908181" />
+<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/b1c09ea2-324c-4750-981c-63398f908181" />
 
 
 ### Test de cobertura
 
-<img width="1010" height="600" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
+<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
 
 ---
 
