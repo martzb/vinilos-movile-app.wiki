@@ -249,7 +249,7 @@ El uso de co-rutinas en los ViewModels garantiza que la aplicación mantenga una
 
 ---
 
-| Sección | Brian Martínez | David Rojas | Diego Rojas | Rubén Camargo |
+| Sección | Brian Martínez | David Rojas | Diego Rojas | Ruben Camargo |
 |---|---|---|---|---|
 | **Keep Doing** — Seguir haciendo |  |  |  |  |
 | **More of** — Hacer más |  |  |  |  |
