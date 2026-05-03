@@ -290,6 +290,14 @@ Día 7 - Video Final :active, a7, after a6, 1d
 * **PASA:** El Monkey no arroja crash, los scripts de Espresso y Kraken llegan al final del flujo y la app renderiza la información de los endpoints correctamente en VRT.
 * **FALLA:** El emulador muestra el diálogo "App not responding", un "ClassCastException" (como el solucionado en este sprint) o se detecta una `FATAL EXCEPTION` en los logs del sistema.
 ---
+
+## 6. Reporte de pruebas Espresso
+
+falta
+
+## Grabación demostración de pruebas
+[insertar video]
+
 ## Backlog Jira Express (Hitos Realizados)
 | ID | Tarea | Estado |
 | :--- | :--- | :--- |
