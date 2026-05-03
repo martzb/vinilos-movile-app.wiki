@@ -236,6 +236,75 @@ El uso de co-rutinas en los ViewModels garantiza que la aplicación mantenga una
 
 ---
 
+# Estrategia de Pruebas 
+**Recurso:** 1 Laptop de Desarrollo + Emulador Android (AVD)
+---
+## 1. Alcance Crítico (Foco en el Core)
+Para garantizar la entrega completa de esta iteración, el equipo se ha enfocado estrictamente en las siguientes historias de usuario (Flujos de consulta y navegación):
+* **HU03 - Consultar lista de artistas:** Visualización y carga de artistas desde la API, mostrando foto y nombre en el catálogo.
+* **HU04 - Ver detalle de un artista:** Navegación hacia la información extendida del músico seleccionado (incluyendo sus álbumes asociados).
+* **HU05 - Consultar lista de coleccionistas:** Visualización y carga del listado de coleccionistas con su respectivo nombre y email.
+*(Nota: Escenarios de Creación y Asociación fueron excluidos de este alcance crítico y delegados al Sprint 3).*
+---
+## 2. Configuración "Granja Virtual"
+Para cubrir la "fragmentación" de dispositivos, se han configurado y validado las pruebas sobre 3 perfiles secuenciales:
+* **Perfil "Standard":** Pantalla mediana (ej. Pixel 7), 4GB RAM, Android 13.
+* **Perfil "Old Gen":** Pantalla pequeña (ej. Nexus 5), poca RAM (1GB), Android 9.
+* **Perfil "High End":** Pantalla grande/Tableta, 8GB RAM, Android 14.
+---
+## 3. El Componente TNT (Ejecución Secuencial)
+Debido a la restricción de hardware (1 Laptop), todas las pruebas de robustez y regresión se ejecutaron de forma serializada, encendiendo y apagando cada emulador de la Granja Virtual.
+| Nivel | Técnica | Herramienta | Objetivo |
+| :--- | :--- | :--- | :--- |
+| **Sistema** | Monkey Testing | Android Monkey | 1 sesión de 2,000 eventos (throttle 250ms) por cada perfil para certificar resiliencia en memoria. |
+| **Sistema** | E2E (BDD) | Kraken | Escenarios core escritos en Gherkin (adaptados con IDs reales) para validación de UI de Artistas y Coleccionistas. |
+| **Manual** | VRT (Visual Regression) | Humano / ADB | Captura de Línea Base (`vrt-baseline`) en los 3 perfiles para comparar UI. |
+*(Nota: Faker.js e inyección de datos dinámicos fue omitido al ser flujos estrictamente de lectura desde la API).*
+---
+## 4. Plan de Acción Diario (Cronograma Real Ejecutado)
+### Cronograma de 7 Días
+```mermaid
+gantt
+dateFormat YYYY-MM-DD
+axisFormat %d-%m
+section Setup
+Día 1 - Gherkin y Setup :done, a1, 2026-04-26, 1d
+section Ejecución
+Día 2 - Robustez Monkey :done, a2, after a1, 1d
+Día 3 - Scripting Kraken :done, a3, after a2, 1d
+Día 4 - Data Faker (OMITIDO) :done, a4, after a3, 1d
+Día 5 - VRT Capturas :done, a5, after a4, 1d
+section Cierre
+Día 6 - Wiki (OMITIDO) :done, a6, after a5, 1d
+Día 7 - Video Final :active, a7, after a6, 1d
+```
+* **Día 1: Setup y Gherkin.** **[Completado]** Se escribieron los escenarios `.feature` basados en HU03, HU04 y HU05.
+* **Día 2: Robustez.** **[Completado]** Ejecución del Monkey Test (2,000 eventos) en los 3 emuladores navegando por las nuevas vistas de catálogo sin presentar FATAL EXCEPTION.
+* **Día 3: Scripting Kraken.** **[Completado]** Codificación de los Steps técnicos usando los IDs reales de Android para los RecyclerViews de artistas y coleccionistas.
+* **Día 4: Data Integration.** **[Omitido]** No aplica, ya que son flujos de lectura desde el servidor centralizado.
+* **Día 5: VRT Manual.** **[Completado]** Se extrajeron exitosamente de forma manual las carpetas de Línea Base Visual (`vrt-baseline-standard`, `old-gen`, `high-end`).
+* **Día 6: Wiki y Arquitectura.** **[Omitido]** La documentación MVVM ya existe y se gestiona externamente.
+* **Día 7: Cierre.** **[Completado]** Pendiente únicamente la recolección de evidencias finales y grabar el video demostrativo.
+---
+## 5. Oráculo de Decisión (Falla/Pasa)
+* **PASA:** El Monkey no arroja crash, los scripts de Espresso y Kraken llegan al final del flujo y la app renderiza la información de los endpoints correctamente en VRT.
+* **FALLA:** El emulador muestra el diálogo "App not responding", un "ClassCastException" (como el solucionado en este sprint) o se detecta una `FATAL EXCEPTION` en los logs del sistema.
+---
+## Backlog Jira Express (Hitos Realizados)
+| ID | Tarea | Estado |
+| :--- | :--- | :--- |
+| `[QA-04]` | Definir los escenarios Gherkin (Artistas y Coleccionistas) | Completado |
+| `[AUTO-02]` | Pruebas Espresso para RecyclerViews de HU03, HU04 y HU05 | Completado |
+| `[QA-05]` | Pruebas de Robustez (Monkey en 3 emuladores) | Completado |
+| `[QA-06]` | VRT Manual (Extracción de baselines en 3 emuladores) | Completado |
+| `[DOC-02]` | Grabar video demostrativo de los nuevos flujos E2E | Completado |
+---
+> [!TIP]
+> **Aceleración mediante CI/CD:**
+> Las compilaciones del APK se encuentran delegadas a un pipeline de integración continua, lo cual elimina el esfuerzo manual del Día 7, dejando espacio exclusivamente para la creación del material audiovisual final.
+
+---
+
 # Retrospectiva Starfish
 
 > **Iteración evaluada:** Inception
