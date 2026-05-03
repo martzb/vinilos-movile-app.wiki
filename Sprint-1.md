@@ -338,7 +338,7 @@ Nº de Desarrolladores | 4
 Horas_HUBase=8 | 8
 PHU_HUBase=4 | 4
 Horas   asignadas(N horas * N semanas *  N   desarrolladores) | 80
-Velocidad | 40
+Velocidad (Horas asignadas/(Horas HUBase/PHU HUBase)) | 40
 
 ---
 
