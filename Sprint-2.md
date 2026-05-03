@@ -50,6 +50,8 @@ Publicado automáticamente por el pipeline CI.
 
 ### Sonar Qube
 
+Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor facilidad
+
 #### Pipeline de análisis
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/b1c09ea2-324c-4750-981c-63398f908181" />
@@ -80,10 +82,6 @@ Publicado automáticamente por el pipeline CI.
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
 
 ---
-
-## Actividad del proyecto — 3 mayo 2026, 10:45 AM
-
-Todos los gráficos corresponden al análisis ejecutado el **3 mayo 2026 a las 10:45 AM** en la rama `main`.
 
 ### Quality Gate Status
 
