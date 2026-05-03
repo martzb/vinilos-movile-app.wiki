@@ -77,7 +77,7 @@ Publicado automáticamente por el pipeline CI.
 
 **Total: 83 tests** (79 nuevos + 4 archivos existentes)
 
-<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
 
 ---
 
@@ -89,7 +89,7 @@ Todos los gráficos corresponden al análisis ejecutado el **3 mayo 2026 a las 1
 
 El Quality Gate pasó por tres estados durante el historial del proyecto hasta quedar en verde:
 
-<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/bec364e7-2e37-4631-ac3e-1a5298d0367d" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/bec364e7-2e37-4631-ac3e-1a5298d0367d" />
 
 | Estado | Descripción |
 |---|---|
@@ -101,25 +101,25 @@ El evento registrado por SonarCloud fue: **"Quality Gate: Green (was Red)"**.
 
 ### Coverage — Líneas cubiertas
 
-<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/ed5fc3f2-9d8e-4905-9ff0-f988fc712343" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/ed5fc3f2-9d8e-4905-9ff0-f988fc712343" />
 
 El gráfico muestra un salto abrupto en las líneas cubiertas ("Covered Lines") alrededor de las 10:00 AM, pasando de ~0 a ~300 líneas. Ese punto corresponde exactamente al push del commit con los 83 tests nuevos. Las "Lines to Cover" se mantuvieron estables (~480), lo que confirma que no se eliminó código sino que se aumentó la cobertura.
 
 ### Issues
 
-<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/92e5f9e4-20a1-4938-9b54-76ebea98b21c" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/92e5f9e4-20a1-4938-9b54-76ebea98b21c" />
 
 El proyecto pasó de **4 issues a 0** tras el análisis. El issue eliminado fue el dead code detectado por el compilador en `AlbumDisplayUtils.kt`: el check `first is Map<*, *>` que siempre evaluaba a `false` porque `performers` ya está tipado como `List<Performer>`.
 
 ### Security Issues
 
-<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/0034ee68-b287-4da3-8c61-9c57a8398582" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/0034ee68-b287-4da3-8c61-9c57a8398582" />
 
 Línea plana en **0** durante todo el historial del proyecto. No se introdujeron ni existían vulnerabilidades de seguridad.
 
 ### Duplicated Lines
 
-<img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/e0fa05de-97d2-4a23-ba78-ac1f530b18f6" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/e0fa05de-97d2-4a23-ba78-ac1f530b18f6" />
 
 Línea plana en **0** durante todo el historial. No hay código duplicado en el proyecto.
 
