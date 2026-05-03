@@ -355,9 +355,6 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 > open espresso-report/app/build/reports/androidTests/connected/index.html
 > ```
 
-
-falta
-
 ## Grabación demostración de pruebas
 [Video de demonstration de pruebas](https://drive.google.com/file/d/1xvpSHfGIKasekcD97VuvudivrI26m-Ny/view?usp=sharing)
 
