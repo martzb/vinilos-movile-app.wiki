@@ -52,6 +52,8 @@ Publicado automáticamente por el pipeline CI.
 
 Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor facilidad
 
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/3e868254-2237-4532-9446-066765318467" />
+
 #### Pipeline de análisis
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/b1c09ea2-324c-4750-981c-63398f908181" />
