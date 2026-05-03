@@ -57,6 +57,27 @@ Publicado automáticamente por el pipeline CI.
 
 ### Test de cobertura
 
+### Resumen
+
+| Archivo de test | Qué cubre | Tests |
+|---|---|---|
+| `AlbumDisplayUtilsTest` | `extractArtistName` y `resolveArtistForRecent` — todas las ramas | 8 |
+| `AlbumViewModelTest` | Carga exitosa, error, recarga, detalle de álbum | 6 |
+| `MusicianViewModelTest` | `MusicianViewModel` + `MusicianDetailViewModel` — éxito, error, recarga, limpieza de error | 8 |
+| `CollectorViewModelTest` | Carga exitosa, error, recarga, lista vacía, limpieza de error | 6 |
+| `RepositoryTest` | `AlbumRepository`, `MusicianRepository`, `CollectorRepository` — éxito y propagación de error | 8 |
+| `AlbumRecentAdapterTest` | `DiffCallback.areItemsTheSame` y `areContentsTheSame` | 4 |
+| `AlbumTrendingAdapterTest` | `DiffCallback.areItemsTheSame` y `areContentsTheSame` | 4 |
+| `TrackAdapterTest` | `TrackDiffCallback.areItemsTheSame` y `areContentsTheSame` | 4 |
+| `CollectorAdapterTest` | `DiffCallback.areItemsTheSame` y `areContentsTheSame` | 5 |
+| `MusicianAdapterTest` | `DiffCallback.areItemsTheSame` y `areContentsTheSame` | 5 |
+| `AlbumModelTest` *(existente)* | Data class `Album` | 6 |
+| `MusicianModelTest` *(existente)* | Data class `Musician` | 6 |
+| `CollectorModelTest` *(existente)* | Data class `Collector` | 5 |
+| `PerformerModelTest` *(existente)* | Data classes `Performer` y `Track` | 7 |
+
+**Total: 83 tests** (79 nuevos + 4 archivos existentes)
+
 <img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
 
 ---
