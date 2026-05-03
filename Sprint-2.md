@@ -52,7 +52,7 @@ Publicado automáticamente por el pipeline CI.
 
 Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor facilidad a continuación se visualiza el estado general en calidad del aplicativo: 
 
-<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/3e868254-2237-4532-9446-066765318467" />
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/5fa6a44a-0631-463d-a4ad-3418b8bc0bf6" />
 
 #### Pipeline de análisis
 
@@ -80,6 +80,9 @@ Se añade el proyecto con su respectiva credencial a SonarQube Cloud para mayor 
 | `PerformerModelTest` *(existente)* | Data classes `Performer` y `Track` | 7 |
 
 **Total: 83 tests** (79 nuevos + 4 archivos existentes)
+
+<img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/702ef1f7-84e0-4513-903f-e51731c4394c" />
+
 
 <img width="1010" height="580" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
 
