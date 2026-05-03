@@ -298,6 +298,11 @@ Para el siguiente sprint, el equipo se compromete a socializar avances y bloqueo
 practicar pair programming en tareas complejas y distribuir más equitativamente las decisiones técnicas, 
 con el objetivo de construir un equipo más cohesionado y con conocimiento compartido.
 
+**Evidencia**
+https://drive.google.com/file/d/11K6eyeg0clLJRjDGxllgyYWJqiwE6hIx/view?usp=sharing.
+
+---
+
 ## Retrospectiva
 
 ### Tabla de velocidad
@@ -325,8 +330,7 @@ Dia | Trabajo   estimado | trabajo   ejecutado
 <img width="1530" height="825" alt="image" src="https://github.com/user-attachments/assets/d555cfc1-7a54-491f-bd9b-40cefad652fa" />
 
 
-**Evidencia**
-https://drive.google.com/file/d/11K6eyeg0clLJRjDGxllgyYWJqiwE6hIx/view?usp=sharing
+
 
 ---
 
