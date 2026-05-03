@@ -76,6 +76,65 @@ En el desarrollo de aplicaciones móviles, las operaciones de red y de acceso a 
     }
 ```
 
-```text
+El viewModelScope.launch crea una co-rutina vinculada al ciclo de vida del ViewModel. Dentro de esta co-rutina se llama a funciones suspend del repositorio (getAlbums() y getAlbumById(id)), que hacen las operaciones de red en segundo plano, la UI no se bloquea mientras se descargan los álbumes o el detalle, y los datos llegan al LiveData para actualizar la pantalla de manera reactiva.
 
+#### CollectorViewModel:
+
+```text
+    fun loadCollectors() {
+        viewModelScope.launch {
+            _isLoading.value = true
+            _error.value = null
+            try {
+                _collectors.value = repository.getCollectors()
+            } catch (e: Exception) {
+                _error.value = "No se pudo cargar la lista de coleccionistas. Verifica tu conexión."
+            } finally {
+                _isLoading.value = false
+            }
+        }
+    }
 ```
+
+La co-rutina se encarga de ejecutar repository.getCollectors() en un hilo de fondo. El resultado se asigna a _collectors, y la UI observa ese LiveData. La lista de coleccionistas se carga sin bloquear la aplicación, incluso si la respuesta del servidor tarda varios segundos.
+
+#### MusicianViewModel:
+
+```text
+    fun loadMusicians() {
+        viewModelScope.launch {
+            _isLoading.value = true
+            _error.value = null
+            try {
+                _musicians.value = repository.getMusicians()
+            } catch (e: Exception) {
+                _error.value = "No se pudo cargar la lista de artistas. Verifica tu conexión."
+            } finally {
+                _isLoading.value = false
+            }
+        }
+    }
+```
+
+La co-rutina ejecuta repository.getMusicians() en segundo plano. El resultado se guarda en _musicians. El catálogo de artistas se obtiene de manera asíncrona, evitando que la pantalla principal se congele mientras se consulta la API.
+
+#### MusicianDetailViewModel
+
+```text
+    fun loadMusicianDetail(musicianId: Int) {
+        viewModelScope.launch {
+            _isLoading.value = true
+            _error.value = null
+            try {
+                val result = repository.getMusician(musicianId)
+                _musician.value = result
+            } catch (e: Exception) {
+                _error.value = "No se pudo cargar el detalle del artista. Verifica tu conexión."
+            } finally {
+                _isLoading.value = false
+            }
+        }
+    }
+```
+
+La corutina ejecuta repository.getMusician(musicianId) en un hilo de fondo. El resultado se asigna a _musician. El detalle de un artista se carga de forma fluida, permitiendo que el usuario siga interactuando con la aplicación mientras se descargan los datos.
