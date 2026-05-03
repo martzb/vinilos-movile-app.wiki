@@ -54,7 +54,6 @@ Publicado automáticamente por el pipeline CI.
 
 <img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/b1c09ea2-324c-4750-981c-63398f908181" />
 
-
 ### Test de cobertura
 
 #### Resumen
@@ -79,6 +78,40 @@ Publicado automáticamente por el pipeline CI.
 **Total: 83 tests** (79 nuevos + 4 archivos existentes)
 
 <img width="1010" height="550" alt="image" src="https://github.com/user-attachments/assets/7871d5ed-3c9c-4bcd-a88c-b20f407da665" />
+
+---
+
+## Actividad del proyecto — 3 mayo 2026, 10:45 AM
+
+Todos los gráficos corresponden al análisis ejecutado el **3 mayo 2026 a las 10:45 AM** en la rama `main`.
+
+### Quality Gate Status
+
+El Quality Gate pasó por tres estados durante el historial del proyecto hasta quedar en verde:
+
+| Estado | Descripción |
+|---|---|
+| `Failed` | Estado inicial — cobertura insuficiente y issues presentes |
+| `Warning` | Estado intermedio durante iteraciones anteriores |
+| `Passed` ✅ | Estado final tras los tests añadidos — **Quality Gate en verde** |
+
+El evento registrado por SonarCloud fue: **"Quality Gate: Green (was Red)"**.
+
+### Coverage — Líneas cubiertas
+
+El gráfico muestra un salto abrupto en las líneas cubiertas ("Covered Lines") alrededor de las 10:00 AM, pasando de ~0 a ~300 líneas. Ese punto corresponde exactamente al push del commit con los 83 tests nuevos. Las "Lines to Cover" se mantuvieron estables (~480), lo que confirma que no se eliminó código sino que se aumentó la cobertura.
+
+### Issues
+
+El proyecto pasó de **4 issues a 0** tras el análisis. El issue eliminado fue el dead code detectado por el compilador en `AlbumDisplayUtils.kt`: el check `first is Map<*, *>` que siempre evaluaba a `false` porque `performers` ya está tipado como `List<Performer>`.
+
+### Security Issues
+
+Línea plana en **0** durante todo el historial del proyecto. No se introdujeron ni existían vulnerabilidades de seguridad.
+
+### Duplicated Lines
+
+Línea plana en **0** durante todo el historial. No hay código duplicado en el proyecto.
 
 ---
 
