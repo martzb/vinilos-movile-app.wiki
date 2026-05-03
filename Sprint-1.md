@@ -303,49 +303,6 @@ https://drive.google.com/file/d/11K6eyeg0clLJRjDGxllgyYWJqiwE6hIx/view?usp=shari
 
 ---
 
-# Retrospectiva Burndown Chard
-
-## Tabla de velocidad
-
-Dia | Trabajo   estimado | trabajo   ejecutado
--- | -- | --
-1 | 22 | 22
-2 | 20 | 19
-3 | 18 | 17
-4 | 16 | 14
-5 | 14 | 13
-6 | 12 | 10
-7 | 10 | 12
-8 | 8 | 11
-9 | 6 | 8
-10 | 5 | 7
-11 | 4 | 5
-12 | 3 | 2
-13 | 2 | 1
-14 | 0 | 0
-
-
-## Grafica
-
-<img width="1530" height="825" alt="image" src="https://github.com/user-attachments/assets/d555cfc1-7a54-491f-bd9b-40cefad652fa" />
-
-## Calculo de velocidad
-
-Nº Horas   por Semana | 10
--- | --
-Nº Semanas | 2
-Nº de Desarrolladores | 4
-Horas_HUBase=8 | 8
-PHU_HUBase=4 | 4
-Horas   asignadas(N horas * N semanas *  N   desarrolladores) | 80
-Velocidad (Horas asignadas/(Horas HUBase/PHU HUBase)) | 40
-
-## Conclucion
-
-La velocidad del equipo en este sprint se calculó en 40 puntos HU, como capacidad teórica derivada de las 80 horas disponibles, mientras que el compromiso real fue de 22 puntos HU. La evolución del sprint mostró un inicio alineado con las expectativas, pero al inicio de la segunda semana se replanteó una tarea más compleja de lo previsto, lo que generó un aumento temporal en los puntos ejecutados. Aun así, el equipo logró recuperar el ritmo y cerrar exitosamente todas las tareas planificadas. Esta diferencia entre capacidad y compromiso evidencia que existe posibilidad y espacio de mejora para futuros sprints, donde un mayor número de puntos podría ser asumido sin comprometer la calidad del trabajo.
-
----
-
 ## Evidencia de reuniones W1
 
 ### Reunión semana 1 — Sprint 1
