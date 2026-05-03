@@ -57,7 +57,7 @@ Publicado automáticamente por el pipeline CI.
 
 ### Test de cobertura
 
-### Resumen
+#### Resumen
 
 | Archivo de test | Qué cubre | Tests |
 |---|---|---|
