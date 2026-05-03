@@ -251,19 +251,14 @@ El uso de co-rutinas en los ViewModels garantiza que la aplicación mantenga una
 
 | Sección | Brian Martínez | David Rojas | Diego Rojas | Rubén Camargo |
 |---|---|---|---|---|
-| **Keep Doing** — Seguir haciendo | - Realizar las tareas a su debido tiempo| - Realizar las tareas a su debido tiempo <br> -Informar por posibles retrasos |-Mantener el enfoque para resolver problemas técnicos <br> -Seguir documentando con la misma claridad | - Liderar la definición técnica del proyecto (pipeline CI/CD, arquitectura, backlog) <br> - Documentar decisiones con alto nivel de detalle y claridad |
-| **More of** — Hacer más | - Atender a tiempo las tareas asignadas | -Tener mas iniciativa en el planteamiento de las actividades |-Participar mas activamente en discusiones técnicas del equipo <br> -Proponer mas mejoras en procesos o arquitectura | - Compartir más el conocimiento técnico con el equipo (pair programming, walkthroughs del pipeline) |
-| **Less of** — Hacer menos | - No esperar el fin de semana para realizar las tareas | -No dialogar tanto con el equipo, ya que reduce la sinergia en el desarrollo de las actividades |-Reducir el sobreanálisis o sobreesfuerzo en tareas que no lo requiere<br> -Evitar aislarnos demasiado en el trabajo individual | - Asumir menos trabajo en solitario sin delegar partes al equipo |
-| **Stop Doing** — Dejar de hacer | - No verificar las entregas asignadas | -No pedir ayuda en tareas, para terminar las tareas mas rapidamente |-No dejar tareas abiertas sin visibilidad para el equipo<br> -No recargar el trabajo buscando un mejor balance entre todos | - Evitar centralizar decisiones de infraestructura sin socializar las opciones primero |
-| **Start Doing** — Empezar a hacer | - Comunicar avances a tiempo | -Realizar tareas con Pair Programing cuando tenga dificultades en la realizacion de alguna |-Comunicar avances y bloqueos de forma más seguida<br> -Pedir feedback de forma temprana | - Crear espacios cortos (15 min) para explicar al equipo las piezas de CI/CD y arquitectura que configuró |
+| **Keep Doing** — Seguir haciendo |  |  |  |  |
+| **More of** — Hacer más |  |  |  |  |
+| **Less of** — Hacer menos |  |  |  |  |
+| **Stop Doing** — Dejar de hacer |  |  |  |  |
+| **Start Doing** — Empezar a hacer |  |  |  |  |
 
 ---
 
 ## Conclusión general
 
-El equipo demostró capacidad técnica para entregar las historias del Sprint 1 en tiempo, 
-pero identificó como área de mejora prioritaria la **comunicación continua durante la ejecución**. 
-La tendencia al trabajo individual generó silos de conocimiento y redujo la sinergia entre miembros. 
-Para el siguiente sprint, el equipo se compromete a socializar avances y bloqueos de forma frecuente, 
-practicar pair programming en tareas complejas y distribuir más equitativamente las decisiones técnicas, 
-con el objetivo de construir un equipo más cohesionado y con conocimiento compartido.
+(Falta)
