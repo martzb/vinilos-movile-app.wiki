@@ -261,4 +261,6 @@ El uso de co-rutinas en los ViewModels garantiza que la aplicación mantenga una
 
 ## Conclusión general
 
-(Falta)
+El equipo demostró capacidad técnica para entregar las historias del Sprint 2 en tiempo y se evidenció mejoras en comparación al sprint 1. Para el siguiente sprint, el equipo se compromete a mantener el rendimiento y calidad que demostró durante este sprint.
+
+Evidencia [insertar enlace del meet de retrospectiva starfish]
