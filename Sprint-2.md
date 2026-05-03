@@ -341,3 +341,36 @@ falta
 El equipo demostró capacidad técnica para entregar las historias del Sprint 2 en tiempo y se evidenció mejoras en comparación al sprint 1. Para el siguiente sprint, el equipo se compromete a mantener el rendimiento y calidad que demostró durante este sprint.
 
 Evidencia [insertar enlace del meet de retrospectiva starfish]
+
+---
+
+## Evidencia de reuniones W5
+
+### Reunión semana 3 — Sprint 2
+
+- **Fecha:** 27 de Abril 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Asignación de historias
+2. Priorización y Distribución de tareas
+
+**Evidencia:** 
+https://drive.google.com/file/d/1CPIq2WrIAPWwtrsRxA3PJxedS8MgSd1h/view?usp=sharing
+
+---
+### Reunión semana 3 — Sprint 1
+
+- **Fecha:** 3 de Mayo 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Entrega parcial de tareas asignadas
+2. Revisión del CI/CD y set de pruebas 
+
+**Evidencia:** 
+https://drive.google.com/file/d/1MQvNlzJ0dvj4QpOluv72498HJt9xPT0C/view?usp=share_link
