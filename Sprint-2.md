@@ -441,7 +441,7 @@ La velocidad del equipo en este sprint se calculó en 40 puntos HU, como capacid
 
 El equipo demostró capacidad técnica para entregar las historias del Sprint 2 en tiempo y se evidenció mejoras en comparación al sprint 1. Para el siguiente sprint, el equipo se compromete a mantener el rendimiento y calidad que demostró durante este sprint.
 
-Evidencia [insertar enlace del meet de retrospectiva starfish]
+Evidencia [[insertar enlace del meet de retrospectiva starfish]](https://drive.google.com/file/d/11xjlkxMttJlJ8FgoHtKsGSX6E9C7jZ5Q/view?usp=sharing)
 
 ---
 
