@@ -394,7 +394,7 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 ---
 
 
-# Retrospectiva Burndown Chard (Sprint 1)
+# Retrospectiva Burndown Chart (Sprint 1)
 
 ## Tabla de velocidad
 
