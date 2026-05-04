@@ -305,7 +305,7 @@ Día 7 - Video Final :active, a7, after a6, 1d
 * **Día 4: Data Integration.** **[Omitido]** No aplica, ya que son flujos de lectura desde el servidor centralizado.
 * **Día 5: VRT Manual.** **[Completado]** Se extrajeron exitosamente de forma manual las carpetas de Línea Base Visual (`vrt-baseline-standard`, `old-gen`, `high-end`).
 * **Día 6: Wiki y Arquitectura.** **[Omitido]** La documentación MVVM ya existe y se gestiona externamente.
-* **Día 7: Cierre.** **[Completado]** Pendiente únicamente la recolección de evidencias finales y grabar el video demostrativo.
+* **Día 7: Cierre.** **[Completado]** evidencias compartidas.
 ---
 ## 5. Oráculo de Decisión (Falla/Pasa)
 * **PASA:** El Monkey no arroja crash, los scripts de Espresso y Kraken llegan al final del flujo y la app renderiza la información de los endpoints correctamente en VRT.
@@ -441,7 +441,7 @@ La velocidad del equipo en este sprint se calculó en 40 puntos HU, como capacid
 
 El equipo demostró capacidad técnica para entregar las historias del Sprint 2 en tiempo y se evidenció mejoras en comparación al sprint 1. Para el siguiente sprint, el equipo se compromete a mantener el rendimiento y calidad que demostró durante este sprint.
 
-Evidencia [[insertar enlace del meet de retrospectiva starfish]](https://drive.google.com/file/d/11xjlkxMttJlJ8FgoHtKsGSX6E9C7jZ5Q/view?usp=sharing)
+Evidencia [retrospectiva starfish](https://drive.google.com/file/d/11xjlkxMttJlJ8FgoHtKsGSX6E9C7jZ5Q/view?usp=sharing)
 
 ---
 
