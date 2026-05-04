@@ -462,7 +462,7 @@ Evidencia [[insertar enlace del meet de retrospectiva starfish]](https://drive.g
 https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=sharing
 
 ---
-### Reunión semana 3 — Sprint 1
+### Reunión semana 4 — Sprint 2
 
 - **Fecha:** 3 de Mayo 2026
 - **Horario:** 21:00 – 22:00
@@ -474,4 +474,4 @@ https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=shari
 2. Revisión del CI/CD y set de pruebas 
 
 **Evidencia:** 
-https://drive.google.com/file/d/1MQvNlzJ0dvj4QpOluv72498HJt9xPT0C/view?usp=share_link
+https://drive.google.com/file/d/1PoiRyekhDlmqBZRzEhJQEstwiFHF_Ihp/view?usp=sharing
