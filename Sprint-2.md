@@ -370,21 +370,37 @@ Los registros `IOException: /dev/input/event0: open failed: EACCES (Permission d
 
 ## VRT — Inspección Visual de Regresión (Línea Base)
 
-Se extrajeron capturas de pantalla de referencia con `adb shell screencap` en cada perfil, cubriendo las 6 pantallas principales:
+Se extrajeron capturas de pantalla de referencia con `adb shell screencap` en cada perfil, cubriendo las 6 pantallas principales.
 
-| Pantalla | Standard | Old Gen | High End |
-|---|---|---|---|
-| Welcome | `vrt_welcome.png` | `vrt_welcome.png` | `vrt_welcome.png` |
-| Catálogo de álbumes | `vrt_catalog.png` | `vrt_catalog.png` | `vrt_catalog.png` |
-| Detalle de álbum | `vrt_detail.png` | `vrt_detail.png` | `vrt_detail.png` |
-| Lista de artistas | `vrt_artists.png` | `vrt_artists.png` | `vrt_artists.png` |
-| Detalle de artista | `vrt_artist_detail.png` | `vrt_artist_detail.png` | `vrt_artist_detail.png` |
-| Lista de coleccionistas | `vrt_collectors.png` | `vrt_collectors.png` | `vrt_collectors.png` |
+### Perfil Standard — Pixel 7, Android 13, 4GB RAM
 
-Carpetas versionadas en el repositorio:
-- [`vrt-baseline-standard/`](vrt-baseline-standard/)
-- [`vrt-baseline-old-gen/`](vrt-baseline-old-gen/)
-- [`vrt-baseline-high-end/`](vrt-baseline-high-end/)
+| Welcome | Catálogo | Detalle álbum |
+|---|---|---|
+| ![welcome](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_welcome.png) | ![catalog](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_catalog.png) | ![detail](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_detail.png) |
+
+| Artistas | Detalle artista | Coleccionistas |
+|---|---|---|
+| ![artists](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_artists.png) | ![artist_detail](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_artist_detail.png) | ![collectors](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_collectors.png) |
+
+### Perfil Old Gen — Nexus 5, Android 9, 1GB RAM
+
+| Welcome | Catálogo | Detalle álbum |
+|---|---|---|
+| ![welcome](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_welcome.png) | ![catalog](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_catalog.png) | ![detail](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_detail.png) |
+
+| Artistas | Detalle artista | Coleccionistas |
+|---|---|---|
+| ![artists](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_artists.png) | ![artist_detail](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_artist_detail.png) | ![collectors](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_collectors.png) |
+
+### Perfil High End — Pixel Tablet, Android 14, 8GB RAM
+
+| Welcome | Catálogo | Detalle álbum |
+|---|---|---|
+| ![welcome](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_welcome.png) | ![catalog](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_catalog.png) | ![detail](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_detail.png) |
+
+| Artistas | Detalle artista | Coleccionistas |
+|---|---|---|
+| ![artists](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_artists.png) | ![artist_detail](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_artist_detail.png) | ![collectors](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_collectors.png) |
 
 **Inspección manual:** En los 3 perfiles la UI renderiza correctamente todos los elementos: RecyclerViews de álbumes, artistas y coleccionistas, imágenes de portada cargadas con Glide, navegación entre fragmentos y barra de tabs. No se detectaron regresiones visuales entre perfiles.
 
