@@ -311,6 +311,124 @@ Día 7 - Video Final :active, a7, after a6, 1d
 * **PASA:** El Monkey no arroja crash, los scripts de Espresso y Kraken llegan al final del flujo y la app renderiza la información de los endpoints correctamente en VRT.
 * **FALLA:** El emulador muestra el diálogo "App not responding", un "ClassCastException" (como el solucionado en este sprint) o se detecta una `FATAL EXCEPTION` en los logs del sistema.
 ---
+# Perfilamiento de la App
+
+> **Objetivo:** Perfilar el desempeño de `com.misw.vinilos` en 3 perfiles de dispositivo distintos para cubrir la fragmentación Android.
+
+---
+
+## Configuración de la Granja Virtual
+
+| Perfil | Dispositivo (AVD) | RAM | Android API |
+|---|---|---|---|
+| **Standard** | Pixel 7 (1080×2400, 411dpi) | 4 GB | API 33 (Android 13) |
+| **Old Gen** | Nexus 5 (1080×1920, 480dpi) | 1 GB | API 28 (Android 9) |
+| **High End** | Pixel Tablet (1600×2560, 276dpi) | 8 GB | API 34 (Android 14) |
+
+Las pruebas se ejecutaron de forma **secuencial** (un emulador a la vez) desde una sola laptop de desarrollo, con ADB, el 17 de Abril de 2026.
+
+---
+
+## Monkey Test — Prueba de Robustez (2,000 eventos)
+
+**Comando ejecutado en cada perfil:**
+```bash
+adb shell monkey -p com.misw.vinilos --throttle 250 -v 2000
+```
+
+### Resultados por perfil
+
+| Perfil | Eventos inyectados | Duración total | FATAL EXCEPTION | ANR de la app | Resultado |
+|---|---|---|---|---|---|
+| **Standard** (Android 13) | 2,000 | ~126.7 s | 0 | 0 | **PASA** |
+| **Old Gen** (Android 9) | 2,000 | ~111.6 s | 0 | 0 | **PASA** |
+| **High End** (Android 14) | 2,000 | ~124.5 s | 0 | 0 | **PASA** |
+
+### Distribución de eventos
+
+| Tipo de evento | % |
+|---|---|
+| Touch (tap/swipe) | 40% |
+| Motion | 15% |
+| Key | 15% |
+| Nav/System | 13% |
+| Trackball | 10% |
+| Flip | 2% |
+| Pinch zoom | 2% |
+| Rotation | 1% |
+| Otros | 2% |
+
+### Análisis de errores en logcat
+
+Los únicos warnings presentes en los tres logcats son **externos a la aplicación**: provienen de procesos del sistema (`BroadcastQueue`, `Conscrypt`, `GLSUser`, `BatteryControllerGoogle`, `ModernMediaScanner`) y de Google Play Services. **Ningún error tiene como origen `com.misw.vinilos`.**
+
+Los registros `IOException: /dev/input/event0: open failed: EACCES (Permission denied)` son esperados: el Monkey intenta acceder a eventos de hardware raw bloqueados por permisos del emulador y no afectan la ejecución de la app.
+
+**Veredicto:** La aplicación superó 6,000 eventos aleatorios acumulados en los 3 perfiles sin presentar ningún crash, FATAL EXCEPTION ni diálogo ANR.
+
+---
+
+## VRT — Inspección Visual de Regresión (Línea Base)
+
+Se extrajeron capturas de pantalla de referencia con `adb shell screencap` en cada perfil, cubriendo las 6 pantallas principales:
+
+| Pantalla | Standard | Old Gen | High End |
+|---|---|---|---|
+| Welcome | `vrt_welcome.png` | `vrt_welcome.png` | `vrt_welcome.png` |
+| Catálogo de álbumes | `vrt_catalog.png` | `vrt_catalog.png` | `vrt_catalog.png` |
+| Detalle de álbum | `vrt_detail.png` | `vrt_detail.png` | `vrt_detail.png` |
+| Lista de artistas | `vrt_artists.png` | `vrt_artists.png` | `vrt_artists.png` |
+| Detalle de artista | `vrt_artist_detail.png` | `vrt_artist_detail.png` | `vrt_artist_detail.png` |
+| Lista de coleccionistas | `vrt_collectors.png` | `vrt_collectors.png` | `vrt_collectors.png` |
+
+Carpetas versionadas en el repositorio:
+- [`vrt-baseline-standard/`](vrt-baseline-standard/)
+- [`vrt-baseline-old-gen/`](vrt-baseline-old-gen/)
+- [`vrt-baseline-high-end/`](vrt-baseline-high-end/)
+
+**Inspección manual:** En los 3 perfiles la UI renderiza correctamente todos los elementos: RecyclerViews de álbumes, artistas y coleccionistas, imágenes de portada cargadas con Glide, navegación entre fragmentos y barra de tabs. No se detectaron regresiones visuales entre perfiles.
+
+---
+
+## Observaciones de Desempeño por Perfil
+
+| Aspecto | Standard (4GB / API 33) | Old Gen (1GB / API 9) | High End (8GB / API 14) |
+|---|---|---|---|
+| Tiempo arranque app | Normal | Ligeramente mayor (~1-2s) | Normal |
+| Carga de listas (RecyclerView) | Fluida | Fluida | Fluida |
+| Carga de imágenes (Glide) | Inmediata (caché activo) | Lenta en primera carga | Inmediata |
+| Navegación entre tabs | Instantánea | Sin retrasos perceptibles | Instantánea |
+| Consumo de memoria | Dentro del límite | Sin OOM | Sin presión |
+| Estabilidad bajo Monkey | 2,000 eventos sin crash | 2,000 eventos sin crash | 2,000 eventos sin crash |
+
+El perfil **Old Gen** (1GB RAM, Android 9) es el más restrictivo. La app no presentó `OutOfMemoryError` gracias a que Glide gestiona el caché de imágenes de forma adaptativa y las co-rutinas cancelan operaciones al destruir el Fragment, evitando fugas de memoria.
+
+---
+
+## Conclusión
+
+La aplicación Vinilos demuestra **estabilidad y correcta adaptación visual** en los 3 perfiles evaluados:
+
+- **0 crashes** en 6,000 eventos Monkey combinados.
+- **0 ANR** registrados en ningún perfil.
+- **UI consistente** verificada manualmente desde 1GB RAM (Android 9) hasta 8GB RAM (Android 14).
+- El uso de **co-rutinas en `viewModelScope`** garantiza que las operaciones de red no bloqueen el hilo principal en ningún dispositivo, incluyendo el perfil Old Gen con hardware más limitado.
+
+### Evidencia
+
+| Artefacto | Ubicación |
+|---|---|
+| Logs Monkey (Standard) | [`reports/monkey/monkey_standard.txt`](reports/monkey/monkey_standard.txt) |
+| Logs Monkey (Old Gen) | [`reports/monkey/monkey_old_gen.txt`](reports/monkey/monkey_old_gen.txt) |
+| Logs Monkey (High End) | [`reports/monkey/monkey_high_end.txt`](reports/monkey/monkey_high_end.txt) |
+| Logcat (Standard) | [`reports/monkey/logcat_standard.txt`](reports/monkey/logcat_standard.txt) |
+| Logcat (Old Gen) | [`reports/monkey/logcat_old_gen.txt`](reports/monkey/logcat_old_gen.txt) |
+| Logcat (High End) | [`reports/monkey/logcat_high_end.txt`](reports/monkey/logcat_high_end.txt) |
+| Capturas VRT Standard | [`vrt-baseline-standard/`](vrt-baseline-standard/) |
+| Capturas VRT Old Gen | [`vrt-baseline-old-gen/`](vrt-baseline-old-gen/) |
+| Capturas VRT High End | [`vrt-baseline-high-end/`](vrt-baseline-high-end/) |
+
+---
 
 ## 6. Reporte de pruebas Espresso
 
