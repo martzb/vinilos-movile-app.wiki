@@ -504,6 +504,33 @@ Las pruebas instrumentadas (Espresso) se ejecutan automáticamente en el emulado
 
 ---
 
+# 7. Análisis y Optimización de Consumo de Memoria
+
+Para garantizar una experiencia de usuario fluida y evitar excepciones críticas de falta de memoria (`OutOfMemoryError`), el equipo de desarrollo implementó una estrategia dual: medición mediante perfilamiento nativo y mitigación activa mediante librerías de gestión de recursos.
+
+## Estrategia de Medición (Perfilamiento)
+Se definió una estrategia de perfilamiento utilizando la herramienta nativa de Android (`adb shell dumpsys meminfo`). Se extrajeron volcados de memoria ( Dalvik Heap y Native Heap) navegando por los flujos principales de la aplicación sobre tres perfiles de hardware que representan la fragmentación del mercado:
+- **High-End** (Alta gama)
+- **Standard** (Gama media)
+- **Old-Gen** (Baja gama / Dispositivos antiguos)
+
+*(Los reportes completos `.txt` y los screenshots generados se encuentran en la carpeta `reports/monkey/` del repositorio).*
+
+## Herramientas de Mitigación y Buenas Prácticas
+Uno de los procesos más costosos en consumo de memoria RAM dentro de Android es la renderización de listas largas con imágenes (portadas de álbumes y fotos de artistas). 
+
+Para mitigar los picos de memoria y optimizar los valores de consumo de forma automática, el proyecto integra **Glide** (`com.github.bumptech.glide`), el estándar de la industria recomendado por Google para la gestión multimedia. 
+
+### ¿Cómo mejora Glide la experiencia de memoria en nuestro código?
+- **Caché en Memoria (LruCache):** Glide mantiene en memoria RAM estrictamente las imágenes que están visibles en la pantalla. A medida que el usuario hace scroll, las imágenes que quedan ocultas son liberadas proactivamente de la memoria.
+- **Bitmap Pooling (Reciclaje):** En lugar de forzar al *Garbage Collector* del sistema operativo a destruir y crear nuevos bloques de memoria por cada álbum cargado, Glide "recicla" los lienzos de memoria (*Bitmaps*) de las imágenes viejas para pintar las nuevas. Esto estabiliza las gráficas del *Dalvik Heap*.
+- **Caché en Disco:** Evita descargar la misma portada del servidor remoto múltiples veces, reduciendo drásticamente el consumo de red y de procesamiento de hilos en segundo plano.
+
+## Conclusión
+La combinación de una arquitectura limpia junto con el caché inteligente de imágenes demuestra un uso aplicado de buenas prácticas. Los reportes de `dumpsys` evidencian que, sin importar si el usuario navega en un dispositivo *Old-Gen* o *High-End*, el consumo de memoria se mantiene encapsulado y estable, protegiendo los recursos del teléfono móvil.
+
+---
+
 # Retrospectiva Starfish
 
 > **Iteración evaluada:** Sprint 1
