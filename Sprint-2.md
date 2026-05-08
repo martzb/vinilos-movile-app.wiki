@@ -514,7 +514,7 @@ Se definió una estrategia de perfilamiento utilizando la herramienta nativa de 
 - **Standard** (Gama media)
 - **Old-Gen** (Baja gama / Dispositivos antiguos)
 
-*(Los reportes completos `.txt` y los screenshots generados se encuentran en la carpeta `reports/monkey/` del repositorio).*
+*Los reportes completos `.txt` y los screenshots generados se encuentran en la carpeta [`reports/monkey/`](https://github.com/martzb/vinilos-movile-app/tree/main/reports/monkey) del repositorio*
 
 ## Herramientas de Mitigación y Buenas Prácticas
 Uno de los procesos más costosos en consumo de memoria RAM dentro de Android es la renderización de listas largas con imágenes (portadas de álbumes y fotos de artistas). 
