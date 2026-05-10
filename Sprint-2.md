@@ -651,3 +651,34 @@ https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=shari
 
 **Evidencia:** 
 https://drive.google.com/file/d/1PoiRyekhDlmqBZRzEhJQEstwiFHF_Ihp/view?usp=sharing
+
+---
+
+## Evidencia de reuniones W5
+
+### Reunión semana 4 — Sprint 2
+
+- **Fecha:** 4 de Mayo 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Revisión de comentarios de tutor para Sprint 2
+
+**Evidencia:** 
+https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=sharing
+
+---
+### Reunión semana 4 — Sprint 2
+
+- **Fecha:** 3 de Mayo 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Google Meet / Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Entrega parcial de los comentarios realizados por el tutor para Sprint 2
+
+**Evidencia:** 
+https://drive.google.com/file/d/1PoiRyekhDlmqBZRzEhJQEstwiFHF_Ihp/view?usp=sharing
