@@ -1,4 +1,4 @@
-## Release v1.0.3
+## Release v1.0.4
 
 Publicado automáticamente por el pipeline CI.
 
@@ -6,9 +6,9 @@ Publicado automáticamente por el pipeline CI.
 
 | Campo | Valor |
 |---|---|
-| **Tag** | `v1.0.3` |
-| **Publicado** | 3 de Mayo 2026 |
-| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.3](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.3) |
+| **Tag** | `v1.0.4` |
+| **Publicado** | 10 de Mayo 2026 |
+| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.3](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.4) |
 | **APK firmado** | `app-release.apk` (5.71 MB) |
 | **Generado por** | github-actions[bot] |
 
