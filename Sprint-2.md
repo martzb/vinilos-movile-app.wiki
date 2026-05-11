@@ -667,7 +667,7 @@ https://drive.google.com/file/d/1PoiRyekhDlmqBZRzEhJQEstwiFHF_Ihp/view?usp=shari
 1. Revisión de comentarios de tutor para Sprint 2
 
 **Evidencia:** 
-https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=sharing
+https://drive.google.com/file/d/1-pAyqixpazGCg07vsbxj2M9nuArd_Vt3/view?usp=sharing
 
 ---
 ### Reunión semana 4 — Sprint 2
@@ -681,4 +681,4 @@ https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=shari
 1. Entrega parcial de los comentarios realizados por el tutor para Sprint 2
 
 **Evidencia:** 
-https://drive.google.com/file/d/1PoiRyekhDlmqBZRzEhJQEstwiFHF_Ihp/view?usp=sharing
+https://drive.google.com/file/d/1mkZ7u3CZY9JFKlpJoR8aRBGIji1WNknw/view?usp=sharing
