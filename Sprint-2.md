@@ -623,7 +623,7 @@ Evidencia [retrospectiva starfish](https://drive.google.com/file/d/11xjlkxMttJlJ
 
 ## Evidencia de reuniones W5
 
-### Reunión semana 3 — Sprint 2
+### Reunión semana 5 — Sprint 2
 
 - **Fecha:** 27 de Abril 2026
 - **Horario:** 21:00 – 22:00
@@ -638,7 +638,7 @@ Evidencia [retrospectiva starfish](https://drive.google.com/file/d/11xjlkxMttJlJ
 https://drive.google.com/file/d/15GZ7lP7uC1zbjnhUpDe7y-UBQiNS8STX/view?usp=sharing
 
 ---
-### Reunión semana 4 — Sprint 2
+### Reunión semana 5 — Sprint 2
 
 - **Fecha:** 3 de Mayo 2026
 - **Horario:** 21:00 – 22:00
@@ -656,7 +656,7 @@ https://drive.google.com/file/d/1PoiRyekhDlmqBZRzEhJQEstwiFHF_Ihp/view?usp=shari
 
 ## Evidencia de reuniones W6
 
-### Reunión semana 4 — Sprint 2
+### Reunión semana 6 — Sprint 2
 
 - **Fecha:** 4 de Mayo 2026
 - **Horario:** 21:00 – 22:00
@@ -670,7 +670,7 @@ https://drive.google.com/file/d/1PoiRyekhDlmqBZRzEhJQEstwiFHF_Ihp/view?usp=shari
 https://drive.google.com/file/d/1-pAyqixpazGCg07vsbxj2M9nuArd_Vt3/view?usp=sharing
 
 ---
-### Reunión semana 4 — Sprint 2
+### Reunión semana 6 — Sprint 2
 
 - **Fecha:** 9 de Mayo 2026
 - **Horario:** 21:00 – 22:00
