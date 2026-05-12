@@ -672,7 +672,7 @@ https://drive.google.com/file/d/1-pAyqixpazGCg07vsbxj2M9nuArd_Vt3/view?usp=shari
 ---
 ### Reunión semana 4 — Sprint 2
 
-- **Fecha:** 3 de Mayo 2026
+- **Fecha:** 9 de Mayo 2026
 - **Horario:** 21:00 – 22:00
 - **Medio:** Google Meet / Teams
 - **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
