@@ -14,20 +14,6 @@ Publicado automáticamente por el pipeline CI.
 
 ---
 
-### Release v1.0.5
-
-Publicado automáticamente por el pipeline CI.
-
-| Campo | Valor |
-|---|---|
-| **Tag** | `v1.0.5` |
-| **Publicado** | 10 de Mayo 2026 |
-| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5) |
-| **APK firmado** | `app-release.apk` (5.71 MB) |
-| **Generado por** | github-actions[bot] |
-
----
-
 ## Tareas del Sprint
 
 ### HU06 – Ver detalle de coleccionista
