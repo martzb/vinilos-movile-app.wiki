@@ -16,6 +16,20 @@ Publicado automáticamente por el pipeline CI.
 
 ---
 
+### Release v1.0.5
+
+Publicado automáticamente por el pipeline CI.
+
+| Campo | Valor |
+|---|---|
+| **Tag** | `v1.0.5` |
+| **Publicado** | 10 de Mayo 2026 |
+| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5) |
+| **APK firmado** | `app-release.apk` (5.71 MB) |
+| **Generado por** | github-actions[bot] |
+
+---
+
 ## Tareas del Sprint
 
 ### HU06 – Ver detalle de coleccionista
@@ -41,6 +55,19 @@ Publicado automáticamente por el pipeline CI.
 | 30 | Asociar track a un álbum existente | Brian | Sprint 3 |
 | 31 | Consumir endpoint POST /albums/{id}/tracks | David | Sprint 3 |
 | 32 | Ejecutar pruebas E2E de la asociación de tracks | David | Sprint 3 |
+
+### Tabla de las 8 HU del proyecto
+
+| HU | Descripción | Sprint | Fragmento principal |
+|---|---|---|---|
+| HU01 | Consultar catálogo de álbumes | Sprint 1 | `AlbumFragment` |
+| HU02 | Ver detalle de álbum | Sprint 1 | `AlbumDetailFragment` |
+| HU03 | Consultar listado de artistas | Sprint 2 | `MusicianFragment` |
+| HU04 | Ver detalle de artista | Sprint 2 | `MusicianDetailFragment` |
+| HU05 | Consultar coleccionistas | Sprint 2 | `CollectorFragment` |
+| HU06 | Ver detalle de coleccionista | **Sprint 3** | `CollectorDetailFragment` |
+| HU07 | Crear un álbum | **Sprint 3** | `CreateAlbumFragment` |
+| HU08 | Asociar tracks a álbum | **Sprint 3** | `CreateTrackFragment` |
 
 ---
 
@@ -219,7 +246,7 @@ onView(withId(R.id.rvPerformers)).check(matches(isDisplayed()))
 adb shell monkey -p com.misw.vinilos --throttle 250 -v 2000
 ```
 
-Las pruebas se ejecutaron de forma **secuencial** (un emulador a la vez) desde una sola laptop de desarrollo. Los logs completos están en [`reports/monkey/`](reports/monkey/).
+Las pruebas se ejecutaron de forma **secuencial** (un emulador a la vez) desde una sola laptop de desarrollo. Los logs completos están en [`reports/monkey/`](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/).
 
 ##### Resultados por perfil — datos extraídos de los logs reales
 
@@ -257,19 +284,19 @@ Las siguientes capturas muestran la aplicación activa al momento del perfilamie
 
 **Perfil Standard — Pixel 7, Android 13, 4 GB RAM**
 
-![Monkey Standard](reports/monkey/memory_standard.png)
+![Monkey Standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_standard.png)
 
 > La app muestra el catálogo de álbumes con los carruseles "En tendencia" y "Agregados recientemente" cargados correctamente. Duración real del Monkey: **126.7 s**.
 
 **Perfil Old Gen — Nexus 5, Android 9, 1 GB RAM**
 
-![Monkey Old Gen](reports/monkey/memory_old-gen.png)
+![Monkey Old Gen](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_old-gen.png)
 
 > La app muestra los mismos carruseles en resolución 1080×1920. El Monkey completó los 2,000 eventos en **111.6 s** — el perfil más rápido por la menor resolución de pantalla. Sin OOM.
 
 **Perfil High End — Pixel Tablet, Android 14, 8 GB RAM**
 
-![Monkey High End](reports/monkey/memory_high-end.png)
+![Monkey High End](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_high-end.png)
 
 > La app adapta el layout al formato tablet (1600×2560) mostrando 5 álbumes en el carrusel horizontal. Duración: **124.5 s**. Sin crashes.
 
@@ -354,7 +381,7 @@ Perfilar el desempeño de `com.misw.vinilos` en los nuevos flujos de escritura (
 adb shell dumpsys meminfo com.misw.vinilos
 ```
 
-Los volcados completos están en [`reports/monkey/meminfo_standard.txt`](reports/monkey/meminfo_standard.txt), [`meminfo_old-gen.txt`](reports/monkey/meminfo_old-gen.txt) y [`meminfo_high-end.txt`](reports/monkey/meminfo_high-end.txt).
+Los volcados completos están en [`reports/monkey/meminfo_standard.txt`](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/meminfo_standard.txt), [`meminfo_old-gen.txt`](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/meminfo_old-gen.txt) y [`meminfo_high-end.txt`](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/meminfo_high-end.txt).
 
 ##### Métricas reales de consumo de memoria (PSS Total)
 
@@ -377,15 +404,15 @@ Los volcados completos están en [`reports/monkey/meminfo_standard.txt`](reports
 
 **Perfil Standard (4 GB RAM)**
 
-![meminfo Standard](reports/monkey/memory_standard.png)
+![meminfo Standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_standard.png)
 
 **Perfil Old Gen (1 GB RAM)**
 
-![meminfo Old Gen](reports/monkey/memory_old-gen.png)
+![meminfo Old Gen](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_old-gen.png)
 
 **Perfil High End (8 GB RAM)**
 
-![meminfo High End](reports/monkey/memory_high-end.png)
+![meminfo High End](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_high-end.png)
 
 ##### Observaciones de desempeño por perfil
 
@@ -611,31 +638,31 @@ Se verificó que las pantallas de sprints anteriores no sufrieron regresión vis
 
 | Lista coleccionistas | Catálogo álbumes | Detalle álbum |
 |---|---|---|
-| ![collectors-standard](vrt-baseline-standard/vrt_collectors.png) | ![catalog-standard](vrt-baseline-standard/vrt_catalog.png) | ![detail-standard](vrt-baseline-standard/vrt_detail.png) |
+| ![collectors-standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_collectors.png) | ![catalog-standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_catalog.png) | ![detail-standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_detail.png) |
 
 | Artistas | Detalle artista | Welcome |
 |---|---|---|
-| ![artists-standard](vrt-baseline-standard/vrt_artists.png) | ![artist-detail-standard](vrt-baseline-standard/vrt_artist_detail.png) | ![welcome-standard](vrt-baseline-standard/vrt_welcome.png) |
+| ![artists-standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_artists.png) | ![artist-detail-standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_artist_detail.png) | ![welcome-standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_welcome.png) |
 
 #### Perfil Old Gen — Nexus 5, Android 9, 1 GB RAM
 
 | Lista coleccionistas | Catálogo álbumes | Detalle álbum |
 |---|---|---|
-| ![collectors-old](vrt-baseline-old-gen/vrt_collectors.png) | ![catalog-old](vrt-baseline-old-gen/vrt_catalog.png) | ![detail-old](vrt-baseline-old-gen/vrt_detail.png) |
+| ![collectors-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_collectors.png) | ![catalog-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_catalog.png) | ![detail-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_detail.png) |
 
 | Artistas | Detalle artista | Welcome |
 |---|---|---|
-| ![artists-old](vrt-baseline-old-gen/vrt_artists.png) | ![artist-detail-old](vrt-baseline-old-gen/vrt_artist_detail.png) | ![welcome-old](vrt-baseline-old-gen/vrt_welcome.png) |
+| ![artists-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_artists.png) | ![artist-detail-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_artist_detail.png) | ![welcome-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_welcome.png) |
 
 #### Perfil High End — Pixel Tablet, Android 14, 8 GB RAM
 
 | Lista coleccionistas | Catálogo álbumes | Detalle álbum |
 |---|---|---|
-| ![collectors-high](vrt-baseline-high-end/vrt_collectors.png) | ![catalog-high](vrt-baseline-high-end/vrt_catalog.png) | ![detail-high](vrt-baseline-high-end/vrt_detail.png) |
+| ![collectors-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_collectors.png) | ![catalog-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_catalog.png) | ![detail-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_detail.png) |
 
 | Artistas | Detalle artista | Welcome |
 |---|---|---|
-| ![artists-high](vrt-baseline-high-end/vrt_artists.png) | ![artist-detail-high](vrt-baseline-high-end/vrt_artist_detail.png) | ![welcome-high](vrt-baseline-high-end/vrt_welcome.png) |
+| ![artists-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_artists.png) | ![artist-detail-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_artist_detail.png) | ![welcome-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_welcome.png) |
 
 ### Nuevas pantallas Sprint 3 — HU06, HU07, HU08 (3 perfiles)
 
@@ -647,9 +674,9 @@ Muestra avatar circular (Glide + CircleCrop), nombre, contacto, estadísticas (F
 
 | Perfil | Lista de coleccionistas | Detalle del coleccionista |
 |---|---|---|
-| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![collector-list-old](vrt-baseline-old-gen/vrt_collector_list_sprint3.png) | ![collector-detail-old](vrt-baseline-old-gen/vrt_collector_detail_sprint3.png) |
-| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![collector-list-std](vrt-baseline-standard/vrt_collector_list_sprint3.png) | ![collector-detail-std](vrt-baseline-standard/vrt_collector_detail_sprint3.png) |
-| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![collector-list-high](vrt-baseline-high-end/vrt_collector_list_sprint3.png) | ![collector-detail-high](vrt-baseline-high-end/vrt_collector_detail_sprint3.png) |
+| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![collector-list-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_collector_list_sprint3.png) | ![collector-detail-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_collector_detail_sprint3.png) |
+| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![collector-list-std](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_collector_list_sprint3.png) | ![collector-detail-std](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_collector_detail_sprint3.png) |
+| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![collector-list-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_collector_list_sprint3.png) | ![collector-detail-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_collector_detail_sprint3.png) |
 
 #### HU07 — Crear Álbum
 
@@ -657,9 +684,9 @@ Formulario con selector de portada (galería), campos de nombre, artista (dropdo
 
 | Perfil | Crear Álbum |
 |---|---|
-| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![create-album-old](vrt-baseline-old-gen/vrt_create_album_sprint3.png) |
-| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![create-album-std](vrt-baseline-standard/vrt_create_album_sprint3.png) |
-| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![create-album-high](vrt-baseline-high-end/vrt_create_album_sprint3.png) |
+| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![create-album-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_create_album_sprint3.png) |
+| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![create-album-std](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_create_album_sprint3.png) |
+| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![create-album-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_create_album_sprint3.png) |
 
 #### HU08 — Crear Track
 
@@ -667,9 +694,9 @@ Formulario con nombre del track, duración (auto-formateada `MM:SS` por `TextWat
 
 | Perfil | Crear Track |
 |---|---|
-| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![create-track-old](vrt-baseline-old-gen/vrt_create_track_sprint3.png) |
-| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![create-track-std](vrt-baseline-standard/vrt_create_track_sprint3.png) |
-| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![create-track-high](vrt-baseline-high-end/vrt_create_track_sprint3.png) |
+| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![create-track-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_create_track_sprint3.png) |
+| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![create-track-std](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_create_track_sprint3.png) |
+| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![create-track-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_create_track_sprint3.png) |
 
 ---
 
@@ -679,9 +706,9 @@ Las siguientes capturas fueron tomadas con `adb shell screencap` sobre el estado
 
 | Perfil | App durante el Monkey |
 |---|---|
-| **Standard** — Pixel 7, 4 GB, API 33 | ![monkey-standard](reports/monkey/memory_standard.png) |
-| **Old Gen** — Nexus 5, 1 GB, API 28 | ![monkey-old-gen](reports/monkey/memory_old-gen.png) |
-| **High End** — Pixel Tablet, 8 GB, API 34 | ![monkey-high-end](reports/monkey/memory_high-end.png) |
+| **Standard** — Pixel 7, 4 GB, API 33 | ![monkey-standard](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_standard.png) |
+| **Old Gen** — Nexus 5, 1 GB, API 28 | ![monkey-old-gen](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_old-gen.png) |
+| **High End** — Pixel Tablet, 8 GB, API 34 | ![monkey-high-end](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/monkey/memory_high-end.png) |
 
 **Inspección manual:** En los 3 perfiles la UI renderiza correctamente los carruseles de álbumes y artistas, las imágenes de portada cargadas con Glide y la barra de tabs. No se detectaron regresiones visuales entre perfiles ni respecto al Sprint 2.
 
