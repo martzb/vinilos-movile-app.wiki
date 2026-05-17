@@ -42,19 +42,6 @@ Publicado automáticamente por el pipeline CI.
 | 31 | Consumir endpoint POST /albums/{id}/tracks | David | Sprint 3 |
 | 32 | Ejecutar pruebas E2E de la asociación de tracks | David | Sprint 3 |
 
-### Tabla de las 8 HU del proyecto
-
-| HU | Descripción | Sprint | Fragmento principal |
-|---|---|---|---|
-| HU01 | Consultar catálogo de álbumes | Sprint 1 | `AlbumFragment` |
-| HU02 | Ver detalle de álbum | Sprint 1 | `AlbumDetailFragment` |
-| HU03 | Consultar listado de artistas | Sprint 2 | `MusicianFragment` |
-| HU04 | Ver detalle de artista | Sprint 2 | `MusicianDetailFragment` |
-| HU05 | Consultar coleccionistas | Sprint 2 | `CollectorFragment` |
-| HU06 | Ver detalle de coleccionista | **Sprint 3** | `CollectorDetailFragment` |
-| HU07 | Crear un álbum | **Sprint 3** | `CreateAlbumFragment` |
-| HU08 | Asociar tracks a álbum | **Sprint 3** | `CreateTrackFragment` |
-
 ---
 
 ## Diseño Arquitectónico
