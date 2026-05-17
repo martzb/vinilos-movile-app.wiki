@@ -1,5 +1,3 @@
-# Wiki — Iteración 3 (Sprint 3)
-
 ## APK listo para instalar
 
 ### Release v1.0.6
