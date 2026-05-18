@@ -667,11 +667,11 @@ Las pruebas instrumentadas se ejecutan automáticamente en el emulador Android A
 
 | Sección | Brian Martínez | David Rojas | Diego Rojas | Ruben Camargo |
 |---|---|---|---|---|
-| **Keep Doing** — Seguir haciendo | | | | |
-| **More of** — Hacer más | | | | |
-| **Less of** — Hacer menos | | | | |
-| **Stop Doing** — Dejar de hacer | | | | |
-| **Start Doing** — Empezar a hacer | | | | |
+| **Keep Doing** — Seguir haciendo | | Preguntar de avances sobre tareas de las que dependia para inciar | | |
+| **More of** — Hacer más | | Comunicar tiempos sobre realizacion delas tareas para mejorar la sinergia del trabajo | | |
+| **Less of** — Hacer menos | | No comunicarme frecuentemente sobre avances o retrasos | | |
+| **Stop Doing** — Dejar de hacer | | Atorarme en errores y bugs sin comentarlos, ya que podria ser que otra persona ya los tuvo y podria ayudarme | | |
+| **Start Doing** — Empezar a hacer | | Comunicar fallos o dudas sobre ciertos funcionamientos recien se presentan | | |
 
 ---
 
