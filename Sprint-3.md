@@ -41,6 +41,15 @@ Publicado automáticamente por el pipeline CI.
 | 32 | Ejecutar pruebas E2E de la asociación de tracks | David | Sprint 3 |
 
 ---
+## SonarQube
+
+<img width="1600" height="1039" alt="image" src="https://github.com/user-attachments/assets/1447ded1-17e8-4640-aa75-a86f42d82af5" />
+
+<img width="1600" height="1039" alt="image" src="https://github.com/user-attachments/assets/33315209-40b5-40c1-b698-0f9f0beba5d7" />
+
+<img width="1600" height="1039" alt="image" src="https://github.com/user-attachments/assets/5851f6c2-d125-4659-a54f-fa82b0ce6ff5" />
+
+---
 
 ## Artefactos de Prueba
 
