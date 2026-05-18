@@ -8,7 +8,7 @@ Publicado automáticamente por el pipeline CI.
 |---|---|
 | **Tag** | `v1.0.5` |
 | **Publicado** | 17 de Mayo 2026 |
-| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.6](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5) |
+| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5) |
 | **APK firmado** | `app-release.apk` (5.71 MB) |
 | **Generado por** | github-actions[bot] |
 
