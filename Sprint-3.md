@@ -675,45 +675,6 @@ Las pruebas instrumentadas se ejecutan automáticamente en el emulador Android A
 
 ---
 
-## Retrospectiva Burndown Chart (Sprint 3)
-
-### Tabla de velocidad
-
-| Día | Trabajo estimado | Trabajo ejecutado |
-|---|---|---|
-| 1 | 32 | 32 |
-| 2 | 29 | 28 |
-| 3 | 26 | 25 |
-| 4 | 23 | 21 |
-| 5 | 20 | 19 |
-| 6 | 17 | 16 |
-| 7 | 14 | 18 |
-| 8 | 11 | 15 |
-| 9 | 8 | 10 |
-| 10 | 6 | 8 |
-| 11 | 4 | 5 |
-| 12 | 2 | 3 |
-| 13 | 1 | 1 |
-| 14 | 0 | 0 |
-
-### Cálculo de velocidad
-
-| Parámetro | Valor |
-|---|---|
-| Nº Horas por Semana | 10 |
-| Nº Semanas | 2 |
-| Nº de Desarrolladores | 4 |
-| Horas_HUBase | 8 |
-| PHU_HUBase | 4 |
-| Horas asignadas (N horas × N semanas × N desarrolladores) | 80 |
-| Velocidad (Horas asignadas / (Horas HUBase / PHU HUBase)) | 40 |
-
-### Conclusión
-
-La velocidad del equipo se mantuvo en 40 puntos HU de capacidad teórica. El Sprint 3 fue el más complejo al introducir flujos de escritura con validaciones y manejo de errores de red. El pico de trabajo ejecutado en los días 7-8 corresponde a la resolución de los bugs de integración con la API (`BUG-01` al `BUG-06`). Aun así, el equipo cerró las 3 historias planificadas con 128 tests unitarios y 39 tests E2E, Quality Gate en verde y 0 issues activos en SonarQube.
-
----
-
 ## Conclusión General
 
 El equipo completó exitosamente las 3 historias de usuario del Sprint 3, cerrando la implementación completa de las 8 HU del proyecto. La aplicación Vinilos cuenta ahora con flujos de consulta y creación validados mediante:
