@@ -1,14 +1,14 @@
 ## APK listo para instalar
 
-### Release v1.0.6
+### Release v1.0.5
 
 Publicado automáticamente por el pipeline CI.
 
 | Campo | Valor |
 |---|---|
-| **Tag** | `v1.0.6` |
+| **Tag** | `v1.0.5` |
 | **Publicado** | 17 de Mayo 2026 |
-| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.6](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.6) |
+| **Release URL** | [github.com/martzb/vinilos-movile-app/releases/tag/v1.0.6](https://github.com/martzb/vinilos-movile-app/releases/tag/v1.0.5) |
 | **APK firmado** | `app-release.apk` (5.71 MB) |
 | **Generado por** | github-actions[bot] |
 
