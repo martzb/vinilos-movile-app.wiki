@@ -663,15 +663,15 @@ Las pruebas instrumentadas se ejecutan automáticamente en el emulador Android A
 
 ## Retrospectiva Starfish
 
-> **Iteración evaluada:** Sprint 3
+> **Iteración evaluada:** Sprint 2
 
 | Sección | Brian Martínez | David Rojas | Diego Rojas | Ruben Camargo |
 |---|---|---|---|---|
-| **Keep Doing** — Seguir haciendo |Realizar las tareas a su debido tiempo | Preguntar de avances sobre tareas de las que dependia para inciar | | |
-| **More of** — Hacer más |Atender a tiempo las tareas asignadas | Comunicar tiempos sobre realizacion delas tareas para mejorar la sinergia del trabajo | | |
-| **Less of** — Hacer menos |No esperar el fin de semana para realizar las tareas | No comunicarme frecuentemente sobre avances o retrasos | | |
-| **Stop Doing** — Dejar de hacer |No verificar las entregas asignadas | Atorarme en errores y bugs sin comentarlos, ya que podria ser que otra persona ya los tuvo y podria ayudarme | | |
-| **Start Doing** — Empezar a hacer |Comunicar avances a tiempo | Comunicar fallos o dudas sobre ciertos funcionamientos recien se presentan | | |
+| **Keep Doing** — Seguir haciendo |Realizar las tareas a su debido tiempo | Preguntar de avances sobre tareas de las que dependia para inciar | Avanzar de forma proactiva | |
+| **More of** — Hacer más |Atender a tiempo las tareas asignadas | Comunicar tiempos sobre realizacion delas tareas para mejorar la sinergia del trabajo | Colaborativo el trabajo para que sea mas dinámico | |
+| **Less of** — Hacer menos |No esperar el fin de semana para realizar las tareas | No comunicarme frecuentemente sobre avances o retrasos | No dar aviso previo si hay stopper o eventualidad que genere algun atraso| |
+| **Stop Doing** — Dejar de hacer |No verificar las entregas asignadas | Atorarme en errores y bugs sin comentarlos, ya que podria ser que otra persona ya los tuvo y podria ayudarme | Dejar de dar por sentado e ir mas al detalle para hacer mas pulida la entrega| |
+| **Start Doing** — Empezar a hacer |Comunicar avances a tiempo | Comunicar fallos o dudas sobre ciertos funcionamientos recien se presentan | Comunicar dudas con temas técnicos | |
 
 ---
 
