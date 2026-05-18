@@ -692,50 +692,18 @@ El equipo completó exitosamente las 3 historias de usuario del Sprint 3, cerran
 
 - **Fecha:** 11 de Mayo 2026
 - **Horario:** 21:00 – 22:00
-- **Medio:** Google Meet
+- **Medio:** Teams
 - **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
 
 **Agenda:**
 1. Asignación de historias HU06, HU07 y HU08
 2. Priorización y distribución de tareas del Sprint 3
 
-**Evidencia:** *(enlace pendiente)*
+**Evidencia:** https://drive.google.com/file/d/1ybzH54A3RUaubzucMK51mAzpvlRaoEJw/view?usp=sharing
 
 ---
 
 ### Reunión semana 7 — Sprint 3
-
-- **Fecha:** 14 de Mayo 2026
-- **Horario:** 21:00 – 22:00
-- **Medio:** Google Meet
-- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
-
-**Agenda:**
-1. Revisión de avance de HU07 y HU08
-2. Revisión de bugs de integración con la API
-
-**Evidencia:** *(enlace pendiente)*
-
----
-
-## Evidencia de Reuniones W8
-
-### Reunión semana 8 — Sprint 3
-
-- **Fecha:** 15 de Mayo 2026
-- **Horario:** 21:00 – 22:00
-- **Medio:** Google Meet
-- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
-
-**Agenda:**
-1. Revisión de cobertura de tests y Quality Gate SonarQube
-2. Revisión de accesibilidad y VRT en 3 perfiles
-
-**Evidencia:** *(enlace pendiente)*
-
----
-
-### Reunión semana 8 — Sprint 3
 
 - **Fecha:** 17 de Mayo 2026
 - **Horario:** 21:00 – 22:00
@@ -746,4 +714,18 @@ El equipo completó exitosamente las 3 historias de usuario del Sprint 3, cerran
 1. Cierre del Sprint 3 — revisión final de entregables
 2. Video demostrativo y entrega
 
-**Evidencia:** *(enlace pendiente)*
+**Evidencia:** https://drive.google.com/file/d/1whvDSNBbUZf-qRb53Joz9aBi82UASQrW/view?usp=sharing
+
+---
+
+### Reunión semana 7 — Retrospectiva
+
+- **Fecha:** 17 de Mayo 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Retrospectiva Starfish
+
+**Evidencia:** https://drive.google.com/file/d/1gihxrd6Y3Qc0TDt73q3jOCDlBIkkv1yv/view?usp=sharing
