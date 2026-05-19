@@ -1180,7 +1180,7 @@ Dia | Trabajo   estimado | trabajo   ejecutado
 
 ## Grafica
 
-<img width="1529" height="825" alt="image" src="https://github.com/user-attachments/assets/921bc9ab-53f1-4593-b41a-54272501eae3" />
+<img width="1529" height="825" alt="image" src="https://github.com/user-attachments/assets/36081417-0c96-42d6-a3c2-386d58bed538" />
 
 ## Calculo de velocidad
 
