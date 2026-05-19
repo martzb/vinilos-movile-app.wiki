@@ -598,18 +598,22 @@ Dia | Trabajo   estimado | trabajo   ejecutado
 
 ## Calculo de velocidad
 
-Nº Horas   por Semana | 15
+Nº Horas por Semana | 10
 -- | --
 Nº Semanas | 2
 Nº de Desarrolladores | 4
 Horas_HUBase=8 | 8
 PHU_HUBase=4 | 4
-Horas   asignadas(N horas * N semanas *  N   desarrolladores) | 120
-Velocidad (Horas asignadas/(Horas HUBase/PHU HUBase)) | 60
+Horas   asignadas(N horas * N semanas *  N   desarrolladores) | 80
+Velocidad (Horas asignadas/(Horas HUBase/PHU HUBase)) | 40
 
 ## Conclusión
 
-En este sprint la velocidad teórica del equipo fue de 60 puntos HU, derivada de las 120 horas disponibles, mientras que el compromiso real fue de 33 puntos HU. El aumento de horas respecto al sprint anterior se debió a la inclusión de una historia de usuario adicional, lo que permitió asumir una mayor carga de trabajo. A lo largo del sprint se mantuvo un ritmo constante e incluso adelantado frente al estimado, logrando completar todas las tareas planificadas. En comparación con el Sprint 2, el equipo incrementó en un 50% la cantidad de puntos entregados, consolidando una mejora clara en capacidad y eficiencia, y demostrando que puede asumir más historias en futuros sprints sin comprometer la calidad.
+La velocidad del equipo en este sprint se calculó en 40 puntos HU, como capacidad teórica derivada de las 80 horas disponibles, mientras que el compromiso real fue de 22 puntos HU. La evolución del sprint mostró un inicio alineado con las expectativas, pero al inicio de la segunda semana se replanteó una tarea más compleja de lo previsto, lo que generó un aumento temporal en los puntos ejecutados. Aun así, el equipo logró recuperar el ritmo y cerrar exitosamente todas las tareas planificadas. Esta diferencia entre capacidad y compromiso evidencia que existe posibilidad y espacio de mejora para futuros sprints, donde un mayor número de puntos podría ser asumido sin comprometer la calidad del trabajo.
+
+## Conclusión general
+
+El equipo demostró capacidad técnica para entregar las historias del Sprint 2 en tiempo y se evidenció mejoras en comparación al sprint 1. Para el siguiente sprint, el equipo se compromete a mantener el rendimiento y calidad que demostró durante este sprint.
 
 Evidencia [retrospectiva starfish](https://drive.google.com/file/d/11xjlkxMttJlJ8FgoHtKsGSX6E9C7jZ5Q/view?usp=sharing)
 
