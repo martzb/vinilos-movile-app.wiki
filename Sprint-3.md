@@ -269,7 +269,7 @@ Defectos detectados y resueltos durante el Sprint 3:
 
 ---
 
-### Microoptimizaciones Realizadas — Sprint 3
+### Microoptimizaciones Realizadas
 
 Esta sección documenta las decisiones técnicas de optimización aplicadas en el código del Sprint 3, con referencia directa a los archivos fuente del proyecto.
 
