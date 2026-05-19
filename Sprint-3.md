@@ -41,13 +41,94 @@ Publicado automáticamente por el pipeline CI.
 | 32 | Ejecutar pruebas E2E de la asociación de tracks | David | Sprint 3 |
 
 ---
-## SonarQube
+
+## Micro Optimizaciones
+### SonarQube
 
 <img width="1600" height="525" alt="image" src="https://github.com/user-attachments/assets/1447ded1-17e8-4640-aa75-a86f42d82af5" />
 
 <img width="1600" height="525" alt="image" src="https://github.com/user-attachments/assets/33315209-40b5-40c1-b698-0f9f0beba5d7" />
 
 <img width="1600" height="525" alt="image" src="https://github.com/user-attachments/assets/5851f6c2-d125-4659-a54f-fa82b0ce6ff5" />
+
+### Hilos y Co-rutinas
+
+#### Justificación
+En el CreateAlbumViewModel se realizan operaciones de red: cargar músicos desde el endpoint /musicians y enviar un nuevo álbum al backend (POST /albums). Estas operaciones son costosas y no deben ejecutarse en el hilo principal, ya que bloquearían la interfaz y podrían provocar un ANR.
+Por eso se usa viewModelScope.launch, que crea una corutina vinculada al ciclo de vida del ViewModel. De esta forma:
+
+* La UI permanece fluida mientras se realizan las llamadas.
+* Las corutinas se cancelan automáticamente cuando el ViewModel se destruye, evitando fugas de memoria.
+* El código es más legible y seguro que con hilos manuales.
+
+#### Ejemplos con clases específicas
+##### CreateAlbumViewModel
+```text
+fun loadMusicians() {
+    viewModelScope.launch {
+        _isLoading.value = true
+        _error.value = null
+        try {
+            _musicians.value = musicianRepository.getMusicians()
+        } catch (e: Exception) {
+            _error.value = "No se pudo cargar la lista de artistas."
+        } finally {
+            _isLoading.value = false
+        }
+    }
+}
+```
+Aquí la corutina ejecuta musicianRepository.getMusicians() en segundo plano. El resultado se asigna a _musicians, y la UI observa ese LiveData. La lista se carga sin bloquear la aplicación.
+```text
+private fun createAlbum(
+    name: String,
+    coverUrl: String,
+    releaseDate: String,
+    recordLabel: String,
+    genre: String,
+    description: String
+) {
+    viewModelScope.launch {
+        _isLoading.value = true
+        _error.value = null
+        _isSuccess.value = false
+        try {
+            val effectiveCover = coverUrl.ifBlank { PLACEHOLDER_COVER }
+            val request = AlbumRequest(
+                name        = name,
+                cover       = effectiveCover,
+                releaseDate = releaseDate,
+                description = description,
+                genre       = genre,
+                recordLabel = recordLabel
+            )
+            albumRepository.createAlbum(request)
+            _isSuccess.value = true
+        } catch (e: Exception) {
+            _error.value = "Error al crear el álbum. Verifica tu conexión e intenta de nuevo."
+        } finally {
+            _isLoading.value = false
+        }
+    }
+}
+```
+La corutina ejecuta albumRepository.createAlbum(request) en un hilo de fondo. El resultado se refleja en _isSuccess, y la UI muestra el diálogo de éxito sin bloquearse.
+
+#### Beneficios
+El uso de corutinas en el CreateAlbumViewModel asegura que la aplicación mantenga una interfaz fluida, ya que las operaciones de red no bloquean el hilo principal. Al estar vinculadas al ciclo de vida del ViewModel, las corutinas se cancelan automáticamente cuando la vista se destruye, lo que evita fugas de memoria y garantiza un manejo eficiente de recursos. Además, la sintaxis de las corutinas permite un código más limpio y legible, eliminando la complejidad de manejar hilos manuales. Finalmente, los resultados de las operaciones se propagan a través de LiveData, lo que facilita una actualización reactiva de la interfaz sin necesidad de lógica adicional en el Fragment.
+
+#### Micro‑optimizaciones
+Aunque la implementación actual es correcta, existen varias técnicas que pueden mejorar aún más la eficiencia y la claridad del código. Una primera optimización consiste en especificar explícitamente el uso de Dispatchers.IO en las corutinas que realizan operaciones de red o acceso a datos, como getMusicians() y createAlbum(). Esto asegura que dichas tareas se ejecuten en un contexto optimizado para I/O, dejando libre el hilo principal para la UI.
+
+La validación de campos ya está desacoplada y es testeable, lo cual es positivo. Sin embargo, en lugar de exponer los resultados mediante LiveData que puede contener valores nulos, se podría considerar el uso de StateFlow o de un sealed class para representar estados como Loading, Success y Error. Esto reduce la dependencia de valores nulos y hace que el manejo de estados sea más consistente.
+
+En cuanto al adaptador AddedTrackAdapter, el uso de DiffUtil.ItemCallback es una micro‑optimización importante, ya que evita redibujar toda la lista cuando solo cambian algunos elementos. Esta práctica mejora el rendimiento en listas grandes y mantiene la experiencia del usuario más fluida.
+
+Finalmente, la lógica que asigna un placeholder a la portada cuando el usuario no selecciona imagen (coverUrl.ifBlank { PLACEHOLDER_COVER }) es una medida robusta que previene errores en el backend y asegura que siempre exista un valor válido. Este tipo de defensas en el código contribuyen a la estabilidad general de la aplicación.
+
+#### Conclusión
+En conjunto, el CreateAlbumViewModel aplica corutinas de manera adecuada para operaciones de red, garantizando una interfaz responsiva y segura. Las mejoras recomendadas se centran en explicitar el uso de Dispatchers.IO en las corutinas de acceso a datos, adoptar StateFlow o sealed class para representar estados de forma más clara y mantener prácticas óptimas como el uso de DiffUtil en los adaptadores y el manejo de valores por defecto en campos críticos. Con estas técnicas, el código no solo se mantiene correcto, sino que también se optimiza para escalabilidad y mantenibilidad a largo plazo.
+
 
 ---
 
