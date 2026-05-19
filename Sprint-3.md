@@ -684,6 +684,53 @@ Las pruebas instrumentadas se ejecutan automáticamente en el emulador Android A
 
 ---
 
+# Retrospectiva Burndown Chart (Sprint 1)
+
+## Tabla de velocidad
+
+Dia | Trabajo   estimado | trabajo   ejecutado
+-- | -- | --
+1 | 33 | 33
+2 | 30 | 32
+3 | 27 | 30
+4 | 24 | 27
+5 | 21 | 25
+6 | 18 | 22
+7 | 15 | 18
+8 | 12 | 15
+9 | 10 | 13
+10 | 8 | 10
+11 | 6 | 7
+12 | 4 | 5
+13 | 2 | 2
+14 | 0 | 0
+
+## Grafica
+
+<img width="1529" height="825" alt="image" src="https://github.com/user-attachments/assets/921bc9ab-53f1-4593-b41a-54272501eae3" />
+
+## Calculo de velocidad
+
+Nº Horas   por Semana | 10
+-- | --
+Nº Semanas | 2
+Nº de Desarrolladores | 4
+Horas_HUBase=8 | 8
+PHU_HUBase=4 | 4
+Horas   asignadas(N horas * N semanas *  N   desarrolladores) | 80
+Velocidad (Horas asignadas/(Horas HUBase/PHU HUBase)) | 40
+
+## Conclusión
+
+La velocidad del equipo en este sprint se calculó en 40 puntos HU, como capacidad teórica derivada de las 80 horas disponibles, mientras que el compromiso real fue de 22 puntos HU. La evolución del sprint mostró un inicio alineado con las expectativas, pero al inicio de la segunda semana se replanteó una tarea más compleja de lo previsto, lo que generó un aumento temporal en los puntos ejecutados. Aun así, el equipo logró recuperar el ritmo y cerrar exitosamente todas las tareas planificadas. Esta diferencia entre capacidad y compromiso evidencia que existe posibilidad y espacio de mejora para futuros sprints, donde un mayor número de puntos podría ser asumido sin comprometer la calidad del trabajo.
+
+## Conclusión general
+
+El equipo demostró capacidad técnica para entregar las historias del Sprint 2 en tiempo y se evidenció mejoras en comparación al sprint 1. Para el siguiente sprint, el equipo se compromete a mantener el rendimiento y calidad que demostró durante este sprint.
+
+
+---
+
 ## Conclusión General
 
 El equipo completó exitosamente las 3 historias de usuario del Sprint 3, cerrando la implementación completa de las 8 HU del proyecto. La aplicación Vinilos cuenta ahora con flujos de consulta y creación validados mediante:
