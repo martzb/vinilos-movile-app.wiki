@@ -245,12 +245,234 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 | `CreateAlbumFragment` | Sin problemas | **PASA** |
 | `CreateTrackFragment` | Sin problemas | **PASA** |
 
-**Criterios evaluados:**
-- `contentDescription` y `hint` descriptivos en todos los campos de entrada
-- Contraste de color ≥ 4.5:1 en formularios (colores ajustados en commit `44969a2`)
-- Área táctil ≥ 48dp en botones `btnSave` y `btnSubmit`
-- Orden de enfoque de teclado lógico en los formularios
-- Labels de sección legibles por TalkBack (`"Álbumes favoritos"`, `"Artistas favoritos"`)
+#### Criterios evaluados y evidencia en el código
+
+**1. `contentDescription` descriptivo en imágenes**
+
+Todas las imágenes interactivas o informativas tienen descripción para TalkBack:
+
+```xml
+<!-- fragment_collector_detail.xml -->
+<ImageView
+    android:contentDescription="@string/collector_photo_desc"
+    ... />
+
+<!-- fragment_create_album.xml -->
+<ImageView
+    android:contentDescription="@string/hint_album_cover"
+    ... />
+```
+
+Los separadores decorativos y fondos sin información tienen `importantForAccessibility="no"` para que TalkBack los omita:
+
+```xml
+<!-- fragment_collector_detail.xml y fragment_create_track.xml -->
+<View
+    android:importantForAccessibility="no"
+    android:background="@color/text_secondary"
+    android:alpha="0.2" />
+```
+
+**2. `hint` descriptivo en todos los campos de entrada**
+
+```xml
+<!-- fragment_create_album.xml -->
+android:hint="@string/hint_album_name"      <!-- "Nombre del álbum" -->
+android:hint="@string/hint_artist"           <!-- "Artista" -->
+android:hint="@string/hint_release_date"     <!-- "Fecha de lanzamiento" -->
+android:hint="@string/hint_record_label"     <!-- "Sello discográfico" -->
+android:hint="@string/hint_genre"            <!-- "Género" -->
+android:hint="@string/hint_description"      <!-- "Descripción" -->
+
+<!-- fragment_create_track.xml -->
+android:hint="Nombre del Track"
+android:hint="Duración (mm:ss)"
+```
+
+**3. Área táctil ≥ 48dp en botones y controles**
+
+```xml
+<!-- fragment_collector_detail.xml — botones Follow y Message -->
+android:minHeight="48dp"
+```
+
+Los botones `btnSave` (`CreateAlbumFragment`) y `btnSubmit` (`CreateTrackFragment`) usan `MaterialButton` con altura mínima de 48dp por defecto del tema Material.
+
+**4. Contraste de color ≥ 4.5:1**
+
+Los colores del formulario fueron ajustados en el commit `44969a2` para cumplir el ratio de contraste WCAG AA (4.5:1) en texto sobre fondo de `TextInputLayout`.
+
+**5. Labels de sección legibles por TalkBack**
+
+Las etiquetas `"Álbumes favoritos"` y `"Artistas favoritos"` en `CollectorDetailFragment` son `TextView` con texto explícito, accesibles para TalkBack sin configuración adicional.
+
+#### Evidencia visual — Capturas de los 3 fragmentos nuevos (Accessibility Scanner)
+
+Las siguientes capturas muestran los 3 nuevos fragmentos del Sprint 3 en los 3 perfiles de la Granja Virtual, verificando que los layouts renderizan correctamente los elementos de accesibilidad (labels, hints, áreas táctiles) en todas las resoluciones objetivo.
+
+##### HU06 — `CollectorDetailFragment`
+
+| Perfil | Captura |
+|---|---|
+| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![collector-detail-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_collector_detail_sprint3.png) |
+| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![collector-detail-std](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_collector_detail_sprint3.png) |
+| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![collector-detail-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_collector_detail_sprint3.png) |
+
+> Se verificó: avatar con `contentDescription`, labels de sección "Álbumes favoritos" y "Artistas favoritos" visibles, botones "Follow" y "Message" con `minHeight="48dp"`, separadores decorativos con `importantForAccessibility="no"`.
+
+##### HU07 — `CreateAlbumFragment`
+
+| Perfil | Captura |
+|---|---|
+| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![create-album-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_create_album_sprint3.png) |
+| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![create-album-std](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_create_album_sprint3.png) |
+| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![create-album-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_create_album_sprint3.png) |
+
+> Se verificó: 6 campos con `hint` descriptivos visibles como floating label, imagen de portada con `contentDescription`, contraste ≥ 4.5:1, botón "Guardar" con área táctil ≥ 48dp.
+
+##### HU08 — `CreateTrackFragment`
+
+| Perfil | Captura |
+|---|---|
+| **Old Gen** — Nexus 5, Android 9, 1 GB RAM | ![create-track-old](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-old-gen/vrt_create_track_sprint3.png) |
+| **Standard** — Pixel 7, Android 13, 4 GB RAM | ![create-track-std](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-standard/vrt_create_track_sprint3.png) |
+| **High End** — Pixel Tablet, Android 14, 8 GB RAM | ![create-track-high](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/vrt-baseline-high-end/vrt_create_track_sprint3.png) |
+
+> Se verificó: campos "Nombre del Track" y "Duración (mm:ss)" con hints visibles, separador decorativo con `importantForAccessibility="no"`, botón "Agregar Track" con área táctil ≥ 48dp.
+
+---
+
+### Buenas Prácticas — Consumo de Memoria, Prevención de ANR y Accesibilidad
+
+Esta sección documenta las prácticas adoptadas en el Sprint 3 para garantizar estabilidad, bajo consumo de memoria y accesibilidad universal, con referencia directa al código del proyecto.
+
+#### Consumo de Memoria
+
+**1. `_binding = null` en `onDestroyView()` — prevención de memory leaks**
+
+Los 3 fragmentos nuevos implementan el patrón recomendado por Google para ViewBinding:
+
+```kotlin
+// CollectorDetailFragment.kt, CreateAlbumFragment.kt, CreateTrackFragment.kt
+private var _binding: FragmentXxxBinding? = null
+private val binding get() = _binding!!
+
+override fun onDestroyView() {
+    super.onDestroyView()
+    _binding = null   // libera la referencia al View tree — evita que el GC retenga todo el layout
+}
+```
+
+Sin esta línea, `_binding` mantiene una referencia fuerte al árbol de vistas destruido. El GC no puede liberarlo mientras el `Fragment` exista en el backstack, causando un memory leak proporcional al tamaño del layout.
+
+**2. `successDialog?.dismiss()` antes de nullear el binding**
+
+```kotlin
+// CreateAlbumFragment.kt
+override fun onDestroyView() {
+    super.onDestroyView()
+    successDialog?.dismiss()   // evita WindowLeaked si el diálogo está abierto al navegar
+    successDialog = null
+    _binding = null
+}
+```
+
+Si el usuario navega hacia atrás mientras el diálogo de éxito está visible, `AlertDialog` mantiene una referencia a la `Window` de la Activity. Llamar a `dismiss()` antes de `onDestroyView()` cierra la ventana limpiamente y evita el error `WindowLeaked` en logcat.
+
+**3. `viewModelScope` cancela co-rutinas automáticamente**
+
+```kotlin
+// CreateTrackViewModel.kt
+fun createTrack(albumId: Int, name: String, duration: String) {
+    viewModelScope.launch {   // ligado al ciclo de vida del ViewModel
+        ...
+    }
+}
+```
+
+`viewModelScope` está vinculado a `ViewModel.onCleared()`. Si el usuario presiona atrás durante un `POST /tracks` en curso, el `ViewModel` se destruye y la co-rutina se cancela automáticamente. No quedan co-rutinas huérfanas consumiendo memoria ni red.
+
+**4. Glide gestiona el caché de imágenes adaptivamente**
+
+```kotlin
+// CollectorDetailFragment.kt
+Glide.with(this)
+    .load(avatarUrl)
+    .placeholder(R.drawable.ic_person)
+    .error(R.drawable.ic_person)
+    .transform(CircleCrop())
+    .into(binding.ivCollectorAvatar)
+```
+
+Glide mantiene un `MemoryCache` (LRU en heap) y un `DiskCache`. Los bitmaps transformados con `CircleCrop` se cachean ya recortados. En el perfil Old Gen (1 GB RAM) Glide reduce automáticamente el tamaño del caché según la memoria disponible, sin `OutOfMemoryError`.
+
+**Métricas de memoria resultantes (PSS Total por perfil):**
+
+| Perfil | RAM | PSS Total | Java Heap | Native Heap |
+|---|---|---|---|---|
+| Standard (API 33) | 4 GB | 96 MB | 14.6 MB | 51.7 MB |
+| Old Gen (API 28) | 1 GB | 70 MB | 12.0 MB | 28.9 MB |
+| High End (API 34) | 8 GB | 117 MB | 10.9 MB | 79.5 MB |
+
+El perfil Old Gen (el más restrictivo) se mantiene en **70 MB PSS**, dentro del presupuesto recomendado para dispositivos de 1 GB RAM sin presentar `OutOfMemoryError`.
+
+---
+
+#### Prevención de ANR
+
+Un ANR (Application Not Responding) ocurre cuando el hilo principal está bloqueado más de 5 segundos. Las siguientes prácticas lo previenen en los flujos nuevos:
+
+**1. Toda operación de red en `viewModelScope` (Dispatchers.IO)**
+
+```kotlin
+// CreateAlbumViewModel.kt
+fun loadMusicians() {
+    viewModelScope.launch {          // dispatcher: Dispatchers.Main.immediate
+        _isLoading.value = true
+        try {
+            _musicians.value = musicianRepository.getMusicians()  // suspend fun → Dispatchers.IO internamente
+        } ...
+    }
+}
+```
+
+`Retrofit` con `suspend fun` ejecuta la llamada HTTP en `Dispatchers.IO` automáticamente. El hilo principal nunca espera la respuesta de red, eliminando la causa más común de ANR.
+
+**2. `validateFields()` síncrona pero sin bloqueo**
+
+La validación del formulario de álbum opera sobre strings en memoria (operaciones de microsegundos). No bloquea el hilo principal más allá del tiempo de rendering normal (< 16 ms).
+
+**3. `DiffUtil` en background thread via `ListAdapter`**
+
+```kotlin
+// AddedTrackAdapter.kt, AlbumCarouselAdapter.kt, PerformerCarouselAdapter.kt
+class XxxAdapter : ListAdapter<T, VH>(DiffCallback())
+```
+
+`ListAdapter` ejecuta `DiffUtil.calculateDiff()` en un hilo de background (pool de `Executors` de AndroidX). El resultado se aplica en el hilo principal solo para los cambios calculados, evitando que una lista grande bloquee el hilo de UI.
+
+**4. Resultado del Monkey Test — 0 ANR en 6,000 eventos**
+
+| Perfil | Eventos | ANR | FATAL EXCEPTION |
+|---|---|---|---|
+| Standard (API 33) | 2,000 | 0 | 0 |
+| Old Gen (API 28) | 2,000 | 0 | 0 |
+| High End (API 34) | 2,000 | 0 | 0 |
+
+---
+
+#### Accesibilidad
+
+**Resumen de buenas prácticas implementadas en los 3 fragmentos nuevos:**
+
+| Práctica | Fragmento | Implementación |
+|---|---|---|
+| `contentDescription` en imágenes | `CollectorDetailFragment`, `CreateAlbumFragment` | `@string/collector_photo_desc`, `@string/hint_album_cover` |
+| `hint` como floating label | `CreateAlbumFragment`, `CreateTrackFragment` | 6 campos con hints via `TextInputLayout` |
+| `importantForAccessibility="no"` en decorativos | Los 3 fragmentos | Separadores y fondos decorativos excluidos de TalkBack |
+| Área táctil ≥ 48dp | Los 3 fragmentos | `minHeight="48dp"` en botones; `MaterialButton` por defecto ≥ 48dp |
+| Contraste ≥ 4.5:1 | `CreateAlbumFragment`, `CreateTrackFragment` | Colores ajustados en commit `44969a2` |
+| Orden de enfoque lógico | `CreateAlbumFragment` | Campos en orden: nombre → artista → fecha → sello → género → descripción |
 
 ---
 
