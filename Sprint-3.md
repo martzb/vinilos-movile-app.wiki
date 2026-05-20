@@ -339,7 +339,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 1 — Pantalla de bienvenida / Home
 
-![Accesibilidad vinilos 1](reports/accessibility/vinilos%201/screenshot_Vinilos_2026-05-20-07:53:12.png)
+![Accesibilidad vinilos 1](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%201/screenshot_Vinilos_2026-05-20-07%3A53%3A12.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -349,7 +349,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 2 — Detalle de álbum (con lista de tracks)
 
-![Accesibilidad vinilos 2](reports/accessibility/vinilos%202/screenshot_Vinilos_2026-05-20-07:59:32.png)
+![Accesibilidad vinilos 2](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%202/screenshot_Vinilos_2026-05-20-07%3A59%3A32.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -362,7 +362,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 3 — CreateTrackFragment (formulario de tracks)
 
-![Accesibilidad vinilos 3](reports/accessibility/vinilos%203/screenshot_Vinilos_2026-05-20-07:59:55.png)
+![Accesibilidad vinilos 3](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%203/screenshot_Vinilos_2026-05-20-07%3A59%3A55.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -375,7 +375,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 4 — Listado de músicos
 
-![Accesibilidad vinilos 4](reports/accessibility/vinilos%204/screenshot_Vinilos_2026-05-20-08:00:19.png)
+![Accesibilidad vinilos 4](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%204/screenshot_Vinilos_2026-05-20-08%3A00%3A19.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -386,7 +386,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 5 — CollectorDetailFragment (detalle de coleccionista)
 
-![Accesibilidad vinilos 5](reports/accessibility/vinilos%205/screenshot_Vinilos_2026-05-20-08:00:36.png)
+![Accesibilidad vinilos 5](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%205/screenshot_Vinilos_2026-05-20-08%3A00%3A36.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -400,7 +400,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 6 — Detalle de álbum (variante)
 
-![Accesibilidad vinilos 6](reports/accessibility/vinilos%206/screenshot_Vinilos_2026-05-20-08:00:55.png)
+![Accesibilidad vinilos 6](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%206/screenshot_Vinilos_2026-05-20-08%3A00%3A55.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -412,7 +412,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 7 — Listado de coleccionistas
 
-![Accesibilidad vinilos 7](reports/accessibility/vinilos%207/screenshot_Vinilos_2026-05-20-08:01:17.png)
+![Accesibilidad vinilos 7](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%207/screenshot_Vinilos_2026-05-20-08%3A01%3A17.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -424,7 +424,7 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 
 ##### Escaneo 8 — CreateAlbumFragment (formulario de álbum)
 
-![Accesibilidad vinilos 8](reports/accessibility/vinilos%208/screenshot_Vinilos_2026-05-20-08:01:56.png)
+![Accesibilidad vinilos 8](https://raw.githubusercontent.com/martzb/vinilos-movile-app/main/reports/accessibility/vinilos%208/screenshot_Vinilos_2026-05-20-08%3A01%3A56.png)
 
 | Categoría | Elemento | Descripción |
 |---|---|---|
@@ -435,6 +435,49 @@ Se ejecutó revisión de accesibilidad con **Accessibility Scanner** de Google s
 | Ajuste de texto | `com.misw.vinilos:id/toolbar` | `ViewGroup` con **altura fija** que contiene una `TextView` con texto ajustable. |
 | Ajuste de texto | `com.misw.vinilos:id/flCoverPicker` | `ViewGroup` con **tamaño fijo** que contiene una `TextView` con texto ajustable. |
 | Texto no expuesto | `com.misw.vinilos:id/etAlbumName` | Posible texto detectado: `"Nombre del Ábum"`. La etiqueta de accesibilidad debería incluir el texto visible. |
+
+---
+
+#### Consolidado de hallazgos por categoría
+
+| Categoría | Pantallas afectadas | Total de hallazgos |
+|---|---|---|
+| **Contraste de texto** | vinilos 2, 3, 5, 6, 8 | 9 |
+| **Ajuste de texto** | vinilos 2, 3, 4, 5, 6, 7, 8 | 13 |
+| **Etiqueta de elemento** | vinilos 4, 5, 7, 8 | 4 |
+| **Descripciones duplicadas** | vinilos 1, 8 | 2 |
+| **Texto no expuesto** | vinilos 8 | 1 |
+| **Total** | | **29** |
+
+#### Problemas de contraste detectados
+
+| Elemento | Contraste actual | Contraste mínimo WCAG AA | Pantalla |
+|---|---|---|---|
+| `btnPlayAll` | 3.95 | 4.50 | vinilos 2, 6 |
+| `trackDuration` | 4.32 | 4.50 | vinilos 2 |
+| `trackDuration` | 3.95 | 4.50 | vinilos 6 |
+| Texto sobre fondo oscuro `[324,421][449,467]` | 3.54 | 4.50 | vinilos 3 |
+| `btnSubmit` | 3.33 | 4.50 | vinilos 3 |
+| `btnFollow` | 3.33 | 4.50 | vinilos 5 |
+| Texto `[1022,1581][1160,1634]` | 4.32 | 4.50 | vinilos 5 |
+| `btnSave` | 3.95 | 4.50 | vinilos 8 |
+
+> El color de fondo común `#7B6CF6` (púrpura del tema) es la causa raíz del bajo contraste en botones y etiquetas. Se recomienda oscurecer el color a un valor cercano a `#5B4CC8` para alcanzar ratio ≥ 4.50 con texto blanco.
+
+---
+
+### Reportes de Defectos
+
+Defectos detectados y resueltos durante el Sprint 3:
+
+| ID | Descripción | Severidad | Estado | Commit |
+|---|---|---|---|---|
+| `BUG-01` | `TextWatcher` con métodos `beforeTextChanged` y `onTextChanged` vacíos causaba que el autoformato `MM:SS` no se activara | Mayor | Resuelto | `ef39051` |
+| `BUG-02` | El diálogo de éxito (`AlertDialog`) no podía cerrarse con el botón atrás del sistema (`setCancelable(false)`) | Menor | Resuelto | `ef2a05e` |
+| `BUG-03` | Endpoint `POST /albums/{id}/tracks` fallaba por URL malformada en `ApiClient` | Mayor | Resuelto | `568945c` |
+| `BUG-04` | `AlbumDetailFragment` mostraba pantalla en blanco cuando el álbum tenía `tracks: []` en lugar de mostrar lista vacía | Menor | Resuelto | `5cab50e` |
+| `BUG-05` | Campo de duración no aplicaba autoformato `MM:SS` al escribir; el usuario debía teclear el `:` manualmente | Menor | Resuelto | `97c516e` |
+| `BUG-06` | `showSuccessDialog()` estaba duplicado en `CreateAlbumFragment` y `CreateTrackFragment`; extraído a `FragmentDialogExt` | Deuda técnica | Resuelto | `134ff7b` |
 
 ---
 
