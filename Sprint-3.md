@@ -1504,3 +1504,33 @@ El equipo completó exitosamente las 3 historias de usuario del Sprint 3, cerran
 1. Retrospectiva Starfish
 
 **Evidencia:** https://drive.google.com/file/d/1gihxrd6Y3Qc0TDt73q3jOCDlBIkkv1yv/view?usp=sharing
+
+---
+
+### Reunión semana 7 — Sprint 3
+
+- **Fecha:** 18 de Mayo 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Revision de comentarios del tutor
+
+**Evidencia:** https://drive.google.com/file/d/1fL4V2VVxtv8spH_c695qnN198dBtxUk2/view?usp=sharing
+
+---
+
+### Reunión semana 7 — Sprint 3
+
+- **Fecha:** 20 de Mayo 2026
+- **Horario:** 21:00 – 22:00
+- **Medio:** Teams
+- **Asistentes:** Rubén Camargo, Diego Rojas, David Rojas, Brian Martínez
+
+**Agenda:**
+1. Revision de correcciones y mejoras recomendadas por el tutor
+
+**Evidencia:** https://drive.google.com/file/d/1R8fg1EiVf3-2i_v2fWOIPOxXa1YOgTwH/view?usp=sharing
+
+
