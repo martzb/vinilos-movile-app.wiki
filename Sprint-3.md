@@ -1507,7 +1507,7 @@ El equipo completó exitosamente las 3 historias de usuario del Sprint 3, cerran
 
 ---
 
-### Reunión semana 7 — Sprint 3
+### Reunión semana 8 — Sprint 3
 
 - **Fecha:** 18 de Mayo 2026
 - **Horario:** 21:00 – 22:00
@@ -1521,7 +1521,7 @@ El equipo completó exitosamente las 3 historias de usuario del Sprint 3, cerran
 
 ---
 
-### Reunión semana 7 — Sprint 3
+### Reunión semana 8 — Sprint 3
 
 - **Fecha:** 20 de Mayo 2026
 - **Horario:** 21:00 – 22:00
